@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <base href="../../../" />
+
+    <title>S.Y. 2021-2022</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/default.css" />
+    <link rel="stylesheet" href="css/default_img.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon" />
+
+    <script
+      src="https://kit.fontawesome.com/471640a028.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      function toggleMenu() {
+        element = document.getElementById("menu");
+        if (element.style.display == "block") element.style.display = "none";
+        else element.style.display = "block";
+      }
+      document.addEventListener("DOMContentLoaded", function () {
+        // Prevent the default behavior when clicking on the links
+        const tocLinks = document.querySelectorAll(
+          ".yearbook-table-of-contents-item"
+        );
+        tocLinks.forEach((link) => {
+          link.addEventListener("click", function (event) {
+            event.preventDefault(); // Prevent the page from reloading
+            const targetId = link.getAttribute("href").substring(1); // Get the target ID
+            const targetSection = document.getElementById(targetId); // Find the section with the matching ID
+
+            if (targetSection) {
+              targetSection.scrollIntoView({ behavior: "smooth" }); // Scroll to the section
+            }
+          });
+        });
+      });
+    </script>
+  </head>
+
+  <body>
+    <div class="header-container">
+      <div class="page-container">
+        <div class="main-header">
+          <div class="org">
+            <div class="logo-container">
+              <a href="index.htm">
+                <img src="img/richmindale100px.webp" alt="" class="logo" />
+              </a>
+            </div>
+            <div class="org-name">Richmindale College</div>
+          </div>
+
+          <div class="top-nav">
+            <a href="rims/login">
+              <div><i class="fa fa-user"></i></div>
+              <div>Student Login</div>
+            </a>
+            <a href="announcement.htm">
+              <div><i class="fa fa-bullhorn"></i></div>
+              <div>Announcements</div>
+            </a>
+
+            <a href="payment">
+              <div><i class="fa fa-credit-card"></i></div>
+              <div>Payments</div>
+            </a>
+            <a href="/enrollment">
+              <div><i class="fa fa-check-square"></i></div>
+              <div>Verify</div>
+            </a>
+          </div>
+
+          <div class="top-nav-menu-icon right">
+            <a href="rims/login"
+              ><i class="fa fa-user" title="User Login"></i
+            ></a>
+            <a href="announcement.htm" class="nav-body-toggle-p"
+              ><i class="fa fa-bullhorn" title="Announcements"></i
+            ></a>
+            <a href="payment" class="nav-body-toggle-p"
+              ><i class="fa fa-credit-card" title="Payments"></i
+            ></a>
+            <a href="/enrollment" class="nav-body-toggle-p"
+              ><i class="fa fa-check-square" title="Verify"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <div class="nav-container">
+      <div class="page-container">
+        <ul class="nav">
+          <li><a href="index.htm">Home</a></li>
+          <li><a href="admissions/index.htm">Admissions</a></li>
+          <li><a href="academics/index.htm">Academics</a></li>
+          <li><a href="admissions/catalog.htm">Catalog</a></li>
+          <li><a href="policies/index.htm">Policies</a></li>
+          <li><a href="services/index.htm">Services</a></li>
+          <li><a href="media/index.htm">Media &amp; Events</a></li>
+          <li><a href="contact">Contact Us</a></li>
+          <li><a href="alumni/index.htm">Alumni</a></li>
+          <li><a href="jobsearch.htm">Job Search</a></li>
+          <li><a href="faq.htm">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Center Navigation -->
+    <div class="nav-body">
+      <div class="page-container">
+        <div class="grid-2">
+          <ul class="nav-body-content">
+            <li><a href="admissions/index.htm">Admissions</a></li>
+            <li class="nav-body-toggle-p">
+              <a href="academics/index.htm">Academics</a>
+            </li>
+            <li class="nav-body-toggle">
+              <a href="admissions/catalog.htm">Catalog</a>
+            </li>
+            <li><a href="services/index.htm">Services</a></li>
+            <li><a href="payment">Payments</a></li>
+            <li class="nav-body-toggle"><a href="contact">Contact Us</a></li>
+            <li class="nav-body-toggle-p"><a href="faq.htm">FAQ</a></li>
+          </ul>
+          <div class="right">
+            <a onclick="javascript:toggleMenu()"
+              ><img
+                class="nav-menu-icon"
+                src="img/menu_dots.png"
+                width="100%"
+                alt=""
+                title="Show Menu"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drop-down Menu -->
+    <div class="nav-container-dd" id="menu">
+      <div class="page-container">
+        <div class="item-icon-2a right">
+          <i
+            class="fa fa-window-close cursor-hand"
+            title="Close Menu"
+            onclick="javascript:toggleMenu()"
+          ></i>
+        </div>
+        <div class="nav-dd">
+          <div class="nav-dd-col">
+            <div class="nav-dd-item"><a href="index.htm">Home</a></div>
+            <div class="nav-dd-item">
+              <a href="admissions/index.htm">Admissions</a>
+            </div>
+            <div class="nav-dd-item"><a href="enrollment">Enrollment</a></div>
+            <div class="nav-dd-item">
+              <a href="academics/index.htm">Academics</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="admissions/catalog.htm">Catalog</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="media/index.htm">Media &amp; Events</a>
+            </div>
+            <div class="nav-dd-item"><a href="about.htm">About Us</a></div>
+            <div class="nav-dd-item"><a href="contact">Contact Us</a></div>
+            <div class="nav-dd-item"><a href="faq.htm">FAQ</a></div>
+          </div>
+          <div class="nav-dd-col">
+            <div class="nav-dd-item">
+              <a href="rims/login" target="_blank">Student Login</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="announcement.htm">Announcements</a>
+            </div>
+            <div class="nav-dd-item"><a href="rims/login">Library</a></div>
+            <div class="nav-dd-item"><a href="payment">Payments</a></div>
+            <div class="nav-dd-item">
+              <a href="services/index.htm">Services</a>
+            </div>
+            <div class="nav-dd-item"><a href="research.htm">Research</a></div>
+            <div class="nav-dd-item">
+              <a href="policies/index.htm">Policies</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="media/index.htm">Alumni Events</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="jobsearch.htm">Job Search</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-header">
+      <div class="media-bg-img">
+        <div class="page-container">
+          <div class="page-header">
+            <!-- Main Page Title -->
+            Student Yearbooks
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-path">
+      <div class="page-container">
+        <div class="lspacer-6">
+          <a href="index.htm">Home</a>
+          &raquo;
+          <a href="media/index.htm">Media &amp; Events</a>
+          &raquo;
+          <a href="media/yearbook/index.htm">Yearbook</a>
+          &raquo;
+          <a href="media/yearbook/2021-2022/index.htm">2021-2022</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <!-- Place your static Page here -->
+
+      <!-- ####################### -->
+
+      <div class="page-container">
+        <div class="vspacer">
+          <div class="item-container-block-yearbook">
+            <div class="flex-container-yearbook">
+              <!-- Sidebar with school years -->
+              <div class="school-years">
+                <ul>
+                  <!-- <li>
+                    <a
+                      href="media/yearbook/2018-2019/index.htm"
+                      class="year-link"
+                      >2018-2019</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="media/yearbook/2019-2020/index.htm"
+                      class="year-link"
+                      >2019-2020</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="media/yearbook/2020-2021/index.htm"
+                      class="year-link"
+                      >2020-2021</a
+                    >
+                  </li> -->
+                  <li>
+                    <a
+                      href="media/yearbook/2021-2022/index.htm"
+                      class="year-link"
+                      style="background-color: #f0f0f0"
+                      >2021-2022</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="media/yearbook/2022-2023/index.htm"
+                      class="year-link"
+                      >2022-2023</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="media/yearbook/2023-2024/index.htm"
+                      class="year-link"
+                      >2023-2024</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="media/yearbook/2024-2025/index.htm"
+                      class="year-link"
+                      >2024-2025</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Right panel with search and content (unique per page) -->
+              <div class="content-area">
+                <div style="display: flex; gap: 10px; width: 100%">
+                  <div class="btn-highlight">
+                    <input
+                      type="button"
+                      value="Search now"
+                      onclick="searchNow()"
+                    />
+                  </div>
+                  <input
+                    type="text"
+                    class="search-input"
+                    id="searchInput"
+                    placeholder="Type here..."
+                  />
+                </div>
+
+                <div class="scrollable-content">
+                  <!-- This content is specific to the selected school year -->
+                  <div class="sub-header-container">
+                    <div class="yearbook-content-title-section">
+                      <!-- <img
+                        src="../../../img/richmindale100px.webp"
+                        height="100px"
+                      /> -->
+                      <!-- <img
+                        src="../../../../newrichmindalecom/img/richmindale100px.webp"
+                        height="100px"
+                      /> -->
+                      <img
+                        src="../../../img/richmindale100px.webp"
+                        height="100px"
+                      />
+                      <span class="yearbook-content-title"
+                        >RICHMINDALE COLLEGE</span
+                      >
+                      <span class="yearbook-content-subtitle"
+                        >Yearbook 2021-2022</span
+                      >
+                    </div>
+                    <div class="yearbook-table-of-contents-container">
+                      <span class="yearbook-content-title"
+                        >TABLE OF CONTENTS</span
+                      >
+                      <div
+                        style="
+                          display: flex;
+                          align-items: center;
+                          flex-direction: column;
+                          gap: 10px;
+                        "
+                      >
+                        <a
+                          href="#kindgarten"
+                          class="yearbook-table-of-contents-item"
+                          >Pre-school (K2)</a
+                        >
+                        <a
+                          href="#elementary"
+                          class="yearbook-table-of-contents-item"
+                          >Elementary (G06)</a
+                        >
+                        <a
+                          href="#junior high"
+                          class="yearbook-table-of-contents-item"
+                          >Junior High School (G10)</a
+                        >
+                        <a
+                          href="#senior high"
+                          class="yearbook-table-of-contents-item"
+                          >Senior High School (G11-G12)</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="allProfilesContainer" style="margin-top: 100px">
+                    <div class="yearbook-profile-title-container">
+                      <span
+                        id="year-level-title"
+                        class="yearbook-content-title"
+                        style="background-color: yellow"
+                      >
+                        KINDERGARTEN
+                      </span>
+                      <span class="yearbook-content-subtitle"> Section 1 </span>
+                    </div>
+
+                    <div id="studentProfile" class="yearbook-profile-container">
+                      <div class="card-yearbook-profile">
+                        <img
+                          src="../../../img/student-icon.webp"
+                          alt="Francis Ryan Gonzales"
+                        />
+                        <div class="yearbook-profile-content">
+                          <h2>Francis Ryan P. Gonzales</h2>
+                          <p><span class="yearbook-label">ID #:</span> 14837</p>
+                          <p>
+                            <span class="yearbook-label">Father's Name:</span>
+                            Ryan Rey G. Gonzales
+                          </p>
+                          <div>
+                            <p>
+                              <span class="yearbook-label">Ambition:</span> To
+                              be a Policeman.
+                            </p>
+                            <p>
+                              <span class="yearbook-label">Motto in Life:</span>
+                              “Dream Big, Be Kind, Shine Bright!”
+                            </p>
+                            <p>
+                              <span class="yearbook-label">Credential:</span> PH
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- End of Static Page -->
+    </div>
+
+    <div class="footer">
+      <div class="page-container">
+        <div class="footer-container">
+          <div class="grid-2 gap-30x30">
+            <div class="footer-section">
+              <div class="footer-title">
+                <a href="index.htm">RICHMINDALE COLLEGE LLC</a>
+              </div>
+              <div class="footer-line"><a href="contact">Contact Us</a></div>
+              <div class="footer-line">
+                <div class="grid-bullet-2">
+                  <div style="margin-left: 2px">
+                    <span class="fas fa-map-marker-alt"></span>
+                  </div>
+                  <div>
+                    &nbsp; 185 N. Apache Trail, Suite 1, Apache Junction<br />
+                    &nbsp; Arizona 85120, United States of America
+                  </div>
+                </div>
+              </div>
+              <div class="footer-line">
+                <a href="mailto:info@richmindale.com">
+                  <span class="grid-bullet-2">
+                    <div><span class="fa fa-envelope"></span></div>
+                    <div class="left">&nbsp; info@richmindale.com</div>
+                  </span>
+                </a>
+              </div>
+              <div class="footer-line">
+                <div class="grid-bullet-2">
+                  <div><span class="fas fa-phone"></span></div>
+                  <div>&nbsp; Phone: +1 (928) 499-3936 / +1 (602) 881-4176</div>
+                </div>
+              </div>
+              <div class="footer-line">&nbsp;</div>
+              <div class="footer-line">Richmindale&reg;</div>
+              <div class="footer-line">Home of the rich minds.</div>
+              <div class="footer-line">
+                Richmindale College LLC. All rights reserved.
+              </div>
+            </div>
+
+            <div class="soc-med">
+              <a
+                href="https://www.facebook.com/richmindale.us"
+                title="www.facebook.com/richmindale.us"
+                ><span class="fab fa-facebook"></span
+              ></a>
+              <!-- a href="https://www.youtube.com/richmindale.us" title="www.youtube.com/richmindale.us"><span class="fa fa-youtube-square"></span></a -->
+            </div>
+          </div>
+
+          <div class="grid-2 gap-30x30">
+            <div class="footer-section">
+              <div class="footer-title">QUICK ACCESS LINKS</div>
+              <div class="footer-line">
+                <a href="academics/programs/index.htm">View Degree Programs</a>
+              </div>
+              <div class="footer-line">
+                <a href="academics/courses/index.htm">View Courses</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions/catalog.htm">View Catalog</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/admissions">Apply for Admission</a>
+              </div>
+              <div class="footer-line">
+                <a href="/enrollment">Enroll in Courses</a>
+              </div>
+              <div class="footer-line">
+                <a href="https://moodle.richmindale.com" target="_blank"
+                  >Participate in Classes</a
+                >
+              </div>
+              <div class="footer-line">
+                <a href="policies/registrar/cancellation.htm"
+                  >Cancel &amp; Refund</a
+                >
+              </div>
+            </div>
+            <div class="footer-section">
+              <div class="footer-title">COMMON SERVICES</div>
+              <div class="footer-line">
+                <a href="policies/admissions/onboarding.htm"
+                  >View Orientation Materials</a
+                >
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/graduation">Apply for Graduation</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/transcript">Request for Transcripts</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/documents">Request for Documents</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/bankpayment">Request for Bank Details</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Transfer Credits</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/contact/complaints">Raise Complaints/Grievance</a>
+              </div>
+            </div>
+
+            <div class="footer-section">
+              <div class="footer-title">EXPLORE RICHMINDALE</div>
+              <div class="footer-line"><a href="index.htm">Home</a></div>
+              <div class="footer-line">
+                <a href="admissions/index.htm">Admissions</a>
+              </div>
+              <div class="footer-line">
+                <a href="/enrollment">Enrollment</a>
+              </div>
+              <div class="footer-line">
+                <a href="academics/index.htm">Academics</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions/catalog.htm">Catalog</a>
+              </div>
+              <div class="footer-line">
+                <a href="media/index.htm">Media &amp; Events</a>
+              </div>
+              <div class="footer-line"><a href="about.htm">About Us</a></div>
+              <div class="footer-line"><a href="contact">Contact Us</a></div>
+              <div class="footer-line"><a href="faq.htm">FAQ</a></div>
+            </div>
+
+            <div class="footer-section">
+              <div class="footer-title">JOIN RICHMINDALE</div>
+              <div class="footer-line">
+                <a href="announcement.htm">Announcements</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Student Login</a>
+              </div>
+              <div class="footer-line"><a href="rims/login">Library</a></div>
+              <div class="footer-line"><a href="payment">Payments</a></div>
+              <div class="footer-line">
+                <a href="services/index.htm">Services</a>
+              </div>
+              <div class="footer-line"><a href="rims/login">Research</a></div>
+              <div class="footer-line">
+                <a href="policies/index.htm">Policies</a>
+              </div>
+              <div class="footer-line">
+                <a href="alumni/index.htm">Alumni Events</a>
+              </div>
+              <div class="footer-line">
+                <a href="jobsearch.htm">Job Search</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fixed footer -->
+      <div class="footer-container-fixed">
+        <div class="page-container">
+          <div class="footer-wrapper">
+            <div class="footer-nav nowrap">
+              <a href="terms.htm" class="nowrap">Terms of Use</a>
+              <span class="sep">|</span>
+              <a href="privacy.htm" class="nowrap">Privacy Policy</a>
+            </div>
+            <div class="footer-copyright">
+              Copyright 2025 Richmindale College LLC
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module">
+      import { gradStudents2122US } from "../../../js/gradStudents2122.js";
+
+      const searchInput = document.getElementById("searchInput"); // Get the input element
+      const allProfilesContainer = document.getElementById(
+        "allProfilesContainer"
+      ); // Get the container
+
+      function searchNow() {
+        const searchTerm = searchInput.value.toLowerCase().trim();
+
+        if (!searchTerm) {
+          displayGradStudents(gradStudents2122US); // If search input is empty, display all students
+          return;
+        }
+
+        // Filter the gradStudents by id or name
+        const filteredStudents = gradStudents2122US.filter((student) => {
+          const studentName = (student.name || "").toLowerCase();
+          const studentId = (student.id || "").toLowerCase();
+          return (
+            studentName.includes(searchTerm) || studentId.includes(searchTerm)
+          );
+        });
+        if (filteredStudents.length === 0) {
+          // Display "Not Found" message
+          allProfilesContainer.innerHTML =
+            '<div class="no-results-message">No students found matching your search.</div>';
+        } else {
+          // Display the filtered students
+          displayGradStudents(filteredStudents);
+          const firstStudent = filteredStudents[0];
+          const levelId = firstStudent.yearLevel?.toUpperCase();
+          if (levelId) {
+            const sectionId = levelId.toLowerCase(); // Match the year level with the section ID
+            const section = document.getElementById(sectionId);
+            if (section) {
+              section.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          }
+        }
+        // // Display the filtered students
+        // displayGradStudents(filteredStudents);
+      }
+
+      // Add an input event listener for real-time filtering
+      searchInput.addEventListener("input", searchNow);
+
+      // You still call displayGradStudents(gradStudents2122PH); initially to show all students on page load
+      displayGradStudents(gradStudents2122US);
+
+      // Function to display students based on filtered data
+      // Modify the displayGradStudents function to add IDs for sections
+
+      function displayGradStudents(data) {
+        const container = document.getElementById("allProfilesContainer");
+        container.innerHTML = ""; // Clear old content
+
+        // Group students by yearLevel
+        const grouped = {};
+        data.forEach((student) => {
+          const level = student.yearLevel?.toUpperCase() || "UNKNOWN";
+          if (!grouped[level]) grouped[level] = [];
+          grouped[level].push(student);
+        });
+
+        // Define custom sorting order for year levels
+        const levelOrder = {
+          KINDERGARTEN: 1,
+          K2: 1, // Pre-school
+          G01: 2,
+          G02: 2,
+          G03: 2,
+          G04: 2,
+          G05: 2,
+          G06: 2, // Elementary
+          G07: 3,
+          G08: 3,
+          G09: 3,
+          G10: 3, // Junior High School
+          G11: 4,
+          G12: 4, // Senior High School
+        };
+
+        // Create sections based on the custom order
+        Object.entries(grouped)
+          .sort(([levelA], [levelB]) => levelOrder[levelA] - levelOrder[levelB]) // Sort by custom level order
+          .forEach(([level, students]) => {
+            const title = getYearLevelTitle(level);
+
+            // Create title container
+            const titleDiv = document.createElement("div");
+            titleDiv.className = "yearbook-profile-title-container";
+
+            // Add an id corresponding to the year level
+            titleDiv.id = level.toLowerCase(); // For example: id="preschool", id="elementary", etc.
+
+            const spanTitle = document.createElement("span");
+            spanTitle.className = "yearbook-content-title";
+            spanTitle.textContent = title;
+
+            const spanSubtitle = document.createElement("span");
+            spanSubtitle.className = "yearbook-content-subtitle";
+            // spanSubtitle.textContent = "Section 1";  Modify as needed
+
+            titleDiv.appendChild(spanTitle);
+            titleDiv.appendChild(spanSubtitle);
+
+            // Create profile container
+            const profileContainer = document.createElement("div");
+            profileContainer.className = "yearbook-profile-container";
+
+            students.forEach((student) => {
+              const profileCard = document.createElement("div");
+              profileCard.className = "card-yearbook-profile";
+
+              const img = document.createElement("img");
+              // img.src = "../../../../newrichmindalecom/img/yearbookProfile.png";
+              // img.src = "../../../img/student-icon.webp";
+              // img.src = `../../../../newrichmindalecom/img/gradStudents2122PH/${student.img}`;
+              img.src = `../../../img/gradStudents2122/${student.img}`;
+              img.alt = student.name;
+
+              const contentDiv = document.createElement("div");
+              contentDiv.className = "yearbook-profile-content";
+
+              contentDiv.innerHTML = `
+          <h2>${student.name}</h2>
+          <div>
+            <p><span class="yearbook-label">Ambition:</span> ${student.ambition}</p>
+            <p><span class="yearbook-label">Motto in Life:</span> “${student.motto}”</p>
+          </div>
+        `;
+
+              profileCard.appendChild(img);
+              profileCard.appendChild(contentDiv);
+              profileContainer.appendChild(profileCard);
+            });
+
+            // Append to main container
+            container.appendChild(titleDiv);
+            container.appendChild(profileContainer);
+          });
+      }
+
+      function getYearLevelTitle(yearLevel) {
+        switch (yearLevel.toUpperCase()) {
+          case "KINDERGARTEN":
+            return "PRE-SCHOOL";
+          case "ELEMENTARY":
+            return "ELEMENTARY";
+          case "JUNIOR HIGH":
+            return "JUNIOR HIGH SCHOOL";
+          case "SENIOR HIGH":
+            return "SENIOR HIGH SCHOOL";
+          default:
+            return "UNKNOWN LEVEL";
+        }
+      }
+
+      // Call the function with your gradStudents data
+      displayGradStudents(gradStudents2122US);
+    </script>
+  </body>
+</html>

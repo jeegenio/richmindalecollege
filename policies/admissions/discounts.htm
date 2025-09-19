@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <base href="../../" />
+
+    <title>Discounts Policy at Richmindale</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/default.css" />
+    <link rel="stylesheet" href="css/default_img.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon" />
+
+    <script type="module">
+      import { submenuToggle } from "../../js/submenuToggle.js";
+      window.submenuToggle = submenuToggle;
+    </script>
+    <script
+      src="https://kit.fontawesome.com/471640a028.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      function toggleMenu() {
+        element = document.getElementById("menu");
+        if (element.style.display == "block") element.style.display = "none";
+        else element.style.display = "block";
+      }
+      let menuExpanded = false;
+    </script>
+  </head>
+
+  <body>
+    <div class="header-container">
+      <div class="page-container">
+        <div class="main-header">
+          <div class="org">
+            <div class="logo-container">
+              <a href="index.htm">
+                <img src="img/richmindale100px.webp" alt="" class="logo" />
+              </a>
+            </div>
+            <div class="org-name">Richmindale College</div>
+          </div>
+
+          <div class="top-nav">
+            <a href="rims/login">
+              <div><i class="fa fa-user"></i></div>
+              <div>Student Login</div>
+            </a>
+            <a href="announcement.htm">
+              <div><i class="fa fa-bullhorn"></i></div>
+              <div>Announcements</div>
+            </a>
+
+            <a href="payment">
+              <div><i class="fa fa-credit-card"></i></div>
+              <div>Payments</div>
+            </a>
+            <a href="/enrollment">
+              <div><i class="fa fa-check-square"></i></div>
+              <div>Verify</div>
+            </a>
+          </div>
+
+          <div class="top-nav-menu-icon right">
+            <a href="rims/login"
+              ><i class="fa fa-user" title="User Login"></i
+            ></a>
+            <a href="announcement.htm" class="nav-body-toggle-p"
+              ><i class="fa fa-bullhorn" title="Announcements"></i
+            ></a>
+            <a href="payment" class="nav-body-toggle-p"
+              ><i class="fa fa-credit-card" title="Payments"></i
+            ></a>
+            <a href="/enrollment" class="nav-body-toggle-p"
+              ><i class="fa fa-check-square" title="Verify"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <div class="nav-container">
+      <div class="page-container">
+        <ul class="nav">
+          <li><a href="index.htm">Home</a></li>
+          <li><a href="admissions/index.htm">Admissions</a></li>
+          <li><a href="academics/index.htm">Academics</a></li>
+          <li><a href="admissions/catalog.htm">Catalog</a></li>
+          <li><a href="policies/index.htm">Policies</a></li>
+          <li><a href="services/index.htm">Services</a></li>
+          <li><a href="media/index.htm">Media &amp; Events</a></li>
+          <li><a href="contact">Contact Us</a></li>
+          <li><a href="alumni/index.htm">Alumni</a></li>
+          <li><a href="jobsearch.htm">Job Search</a></li>
+          <li><a href="faq.htm">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Center Navigation -->
+    <div class="nav-body">
+      <div class="page-container">
+        <div class="grid-2">
+          <ul class="nav-body-content">
+            <li><a href="admissions/index.htm">Admissions</a></li>
+            <li class="nav-body-toggle-p">
+              <a href="academics/index.htm">Academics</a>
+            </li>
+            <li class="nav-body-toggle">
+              <a href="admissions/catalog.htm">Catalog</a>
+            </li>
+            <li><a href="services/index.htm">Services</a></li>
+            <li><a href="payment">Payments</a></li>
+            <li class="nav-body-toggle"><a href="contact">Contact Us</a></li>
+            <li class="nav-body-toggle-p"><a href="faq.htm">FAQ</a></li>
+          </ul>
+          <div class="right">
+            <a onclick="javascript:toggleMenu()"
+              ><img
+                class="nav-menu-icon"
+                src="img/menu_dots.png"
+                width="100%"
+                alt=""
+                title="Show Menu"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drop-down Menu -->
+    <div class="nav-container-dd" id="menu">
+      <div class="page-container">
+        <div class="item-icon-2a right">
+          <i
+            class="fa fa-window-close cursor-hand"
+            title="Close Menu"
+            onclick="javascript:toggleMenu()"
+          ></i>
+        </div>
+        <div class="nav-dd">
+          <div class="nav-dd-col">
+            <div class="nav-dd-item"><a href="index.htm">Home</a></div>
+            <div class="nav-dd-item">
+              <a href="admissions/index.htm">Admissions</a>
+            </div>
+            <div class="nav-dd-item"><a href="enrollment">Enrollment</a></div>
+            <div class="nav-dd-item">
+              <a href="academics/index.htm">Academics</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="admissions/catalog.htm">Catalog</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="media/index.htm">Media &amp; Events</a>
+            </div>
+            <div class="nav-dd-item"><a href="about.htm">About Us</a></div>
+            <div class="nav-dd-item"><a href="contact">Contact Us</a></div>
+            <div class="nav-dd-item"><a href="faq.htm">FAQ</a></div>
+          </div>
+          <div class="nav-dd-col">
+            <div class="nav-dd-item">
+              <a href="rims/login" target="_blank">Student Login</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="announcement.htm">Announcements</a>
+            </div>
+            <div class="nav-dd-item"><a href="nauLibrary.htm">Library</a></div>
+
+            <div class="nav-dd-item"><a href="payment">Payments</a></div>
+            <div class="nav-dd-item">
+              <a href="services/index.htm">Services</a>
+            </div>
+            <div class="nav-dd-item"><a href="research.htm">Research</a></div>
+            <div class="nav-dd-item">
+              <a href="policies/index.htm">Policies</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="media/index.htm">Alumni Events</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="jobsearch.htm">Job Search</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-header">
+      <div class="academics-bg-img">
+        <div class="page-container">
+          <div class="page-header">
+            <!-- Main Page Title -->
+            Discounts Policy
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-path">
+      <div class="page-container sub-menu-container">
+        <div class="lspacer-6">
+          <a href="index.htm">Home</a>
+          &raquo;
+          <a href="policies/index.htm">Policies</a>
+          &raquo;
+          <a href="policies/admissions/discounts.htm">Discounts Policy</a>
+        </div>
+        <div class="sub-menu">
+          <!-- All menu items -->
+          <div class="sub-menu-item hidden-menu">
+            <a href="admissions/catalog.htm">Catalog</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="nauLibrary.htm">Library</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="rims/login">Request of Transcripts</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="academics/programs/index.htm">Degree Program</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="rims/admissions">Apply for Admission</a>
+          </div>
+          <div class="sub-menu-item hidden-menu no-border">
+            <a href="rims/grievance">Raise Complaints/Grievance</a>
+          </div>
+
+          <!-- 3-dot or close icon -->
+          <div
+            class="sub-menu-item.no-border dots-toggle"
+            onclick="submenuToggle()"
+          >
+            <i id="toggleIcon" class="fa fa-ellipsis-v"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <!-- Place your static Page here -->
+
+      <!-- ####################### -->
+
+      <div class="page-container">
+        <div class="vspacer">
+          <div class="content-container-left gap-col-1 more row lspacer">
+            <div class="nowrap">Document No. ADM-1026</div>
+            <div class="nowrap">Revision No. 2505 on May 1, 2025</div>
+          </div>
+
+          <!-- Course Format and Access -->
+          <div class="item-container-block">
+            <div class="page-title item-descr">1. Purpose</div>
+            <div class="vspacer">
+              This policy establishes the eligibility, application process, and
+              conditions for tuition discounts at Richmindale College. It
+              provides a structured approach to awarding discounts and ensures
+              students and applicants understand the available financial
+              benefits.
+            </div>
+
+            <div class="page-title item-descr vspacer">2. Scope</div>
+            <div class="vspacer">
+              This policy applies to all students of Richmindale College
+            </div>
+
+            <div class="page-title item-descr vspacer">3. Policy</div>
+
+            <div class="vspacer">
+              Richmindale College extends its support to its community by
+              providing discounts to degree program applicants and students who
+              want to pursue higher education. This makes education more
+              accessible, especially to the families and communities of
+              Richmindale.
+            </div>
+
+            <div class="vspacer">
+              Students and applicants who are beneficiaries of the discounts of
+              Richmindale College are required to comply with its admission
+              requirements, policies, and procedures.
+            </div>
+
+            <div class="vspacer">
+              Richmindale College offers the following standard discounts.
+              Richmindale College may offer discounts or fee waivers that are
+              not listed on this catalog.
+            </div>
+
+            <div class="emphasize vspacer">
+              Richmindale High School Graduate Discount
+            </div>
+
+            <div class="grid-2 lspacer">
+              <div class="grid-2 lspacer vspacer">
+                <div>&check;</div>
+                <div>
+                  Richmindale College provides a ten percent (10%) tuition
+                  discount on credits enrolled in bachelor&rsquo;s degree to
+                  high school graduates of Richmindale College or other
+                  Richmindale schools worldwide.
+                </div>
+
+                <div>&check;</div>
+                <div>
+                  The discount applies to bachelor&rsquo;s degree programs only.
+                </div>
+
+                <div>&check;</div>
+                <div>
+                  The discount does not apply to fees not covered by the
+                  tuition, such as admission fee, credit transfer evaluation
+                  fee, miscellaneous fee, software licenses, and other fees
+                  required to complete the program.
+                </div>
+
+                <div>&check;</div>
+                <div>
+                  This discount cannot be combined with other discounts, unless
+                  specified.
+                </div>
+              </div>
+            </div>
+
+            <div class="emphasize vspacer">Richmindale Loyalty Discount</div>
+
+            <div class="grid-2 lspacer">
+              <div class="grid-2 lspacer vspacer">
+                <div>&check;</div>
+                <div>
+                  Richmindale College provides a twenty percent (20%) tuition
+                  discount on credits enrolled in bachelor&rsquo;s degree to
+                  student applicants who completed Grade 9 up to Grade 12 and
+                  graduated high school from Richmindale College or other
+                  Richmindale schools worldwide.
+                </div>
+
+                <div>&check;</div>
+                <div>
+                  The discount applies to bachelor&rsquo;s degree programs only.
+                </div>
+
+                <div>&check;</div>
+                <div>
+                  The discount does not apply to fees not covered by the
+                  tuition, such as admission fee, credit transfer evaluation
+                  fee, miscellaneous fee, software licenses, and other fees
+                  required to complete the program.
+                </div>
+
+                <div>&check;</div>
+                <div>
+                  This discount cannot be combined with other discounts, unless
+                  specified.
+                </div>
+              </div>
+            </div>
+
+            <div class="emphasize vspacer">Online Discount Application</div>
+
+            <div class="vspacer">
+              Discount applicants may apply for discount by selecting the Apply
+              Discount option on their admission application on the Richmindale
+              website on Admissions > Apply for Admission, or copy and paste the
+              website link
+              <a href="www.richmindale.com/rims/admissions"
+                >www.richmindale.com/rims/admissions</a
+              >
+              in a web browser. Applicants who missed to select the Apply
+              Discount option on their admission application may modify their
+              admission application on the same website page and link. Changes
+              to the admission application may require another round of review
+              and evaluation of the application, and may cause delays in the
+              admission approval process.
+            </div>
+
+            <div class="vspacer">
+              Students may apply for discount separately outside of the
+              admission application on Services > Apply for Discount, or copy
+              and paste the link
+              <a href="www.richmindale.com/rims/services/discount"
+                >www.richmindale.com/rims/services/discount</a
+              >
+              in a web browser.
+            </div>
+
+            <div class="emphasize vspacer">Manual Discount Application</div>
+
+            <div class="vspacer">
+              Discount applicants may also apply manually by downloading the
+              Discount Application Form from Services > Apply for Discount, or
+              copy and paste the link
+              <a href="www.richmindale.com/rims/services/discount"
+                >www.richmindale.com/rims/services/discount</a
+              >. Fill the form with the required information and sign the
+              appropriate pages digitally using a software application, such as
+              Adobe Acrobat, or manually using wet ink and scan. Submit the
+              filled and signed copy via email to
+              <a href="discounts@richmindale.com">discounts@richmindale.com</a>
+              using the student&rsquo;s registered email address.
+            </div>
+
+            <div class="emphasize vspacer">Discount Application Evaluation</div>
+
+            <div class="vspacer">
+              Discount applicants are notified of their application status
+              through their registered email within 10 business days from the
+              admission application process start date to inform them if they
+              are entitled to any discounts, or if they need to submit more
+              information and/or documents. Discount application status
+              notification may be sent with the admission status notification.
+            </div>
+
+            <div class="vspacer">
+              Applicants who are not approved of any discounts may apply for
+              reconsideration or appeal within 14 calendar days from the
+              discount notification date by completing an appeal form on the
+              website link Services > Discount Appeal, or copy and paste the
+              link
+              <a href="www.richmindale.com/rims/services/discount/appeal"
+                >www.richmindale.com/rims/services/discount/appeal</a
+              >
+              in a web browser. Applicants applying for reconsideration must
+              provide reasons for reconsideration and may provide additional
+              information to support the appeal. Richmindale provides a response
+              to an appeal within 10 business days of the appeal submission
+              date.
+            </div>
+
+            <div class="vspacer">
+              Any approved discounts must be clearly documented in the student
+              enrollment agreement. It is important that applicants must review
+              the discounts in the enrollment agreement at the earliest possible
+              time before signing, and raise any confusion or mistakes as they
+              are provided a specified number of days to return the enrollment
+              agreement, or their admission application is canceled. Discount
+              concerns or complaints may be filed on Services > Discount
+              Complaint, or copy and paste the link
+              <a href="www.richmindale.com/rims/services/discount/complaint"
+                >www.richmindale.com/rims/services/discount/complaint</a
+              >.
+            </div>
+
+            <div class="page-title item-descr vspacer">4. References</div>
+            <div class="grid-2 vspacer">
+              <div>None</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- End of Static Page -->
+    </div>
+
+    <div class="footer">
+      <div class="page-container">
+        <div class="footer-container">
+          <div class="grid-2 gap-30x30">
+            <div class="footer-section">
+              <div class="footer-title">
+                <a href="index.htm">RICHMINDALE COLLEGE LLC</a>
+              </div>
+              <div class="footer-line"><a href="contact">Contact Us</a></div>
+              <div class="footer-line">
+                <div class="grid-bullet-2">
+                  <div style="margin-left: 2px">
+                    <span class="fas fa-map-marker-alt"></span>
+                  </div>
+                  <div>
+                    &nbsp; 185 N. Apache Trail, Suite 1, Apache Junction<br />
+                    &nbsp; Arizona 85120, United States of America
+                  </div>
+                </div>
+              </div>
+              <div class="footer-line">
+                <a href="mailto:info@richmindale.com">
+                  <span class="grid-bullet-2">
+                    <div><span class="fa fa-envelope"></span></div>
+                    <div class="left">&nbsp; info@richmindale.com</div>
+                  </span>
+                </a>
+              </div>
+              <div class="footer-line">
+                <div class="grid-bullet-2">
+                  <div><span class="fas fa-phone"></span></div>
+                  <div>&nbsp; Phone: +1 (928) 499-3936 / +1 (602) 881-4176</div>
+                </div>
+              </div>
+              <div class="footer-line">&nbsp;</div>
+              <div class="footer-line">Richmindale&reg;</div>
+              <div class="footer-line">Home of the rich minds.</div>
+              <div class="footer-line">
+                Richmindale College LLC. All rights reserved.
+              </div>
+            </div>
+
+            <div class="soc-med">
+              <a
+                href="https://www.facebook.com/richmindale.us"
+                title="www.facebook.com/richmindale.us"
+                ><span class="fab fa-facebook"></span
+              ></a>
+            </div>
+          </div>
+
+          <div class="grid-2 gap-30x30">
+            <div class="footer-section">
+              <div class="footer-title">QUICK ACCESS LINKS</div>
+              <div class="footer-line">
+                <a href="academics/programs/index.htm">View Degree Programs</a>
+              </div>
+              <div class="footer-line">
+                <a href="academics/courses/index.htm">View Courses</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions/catalog.htm">View Catalog</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions">Apply for Admission</a>
+              </div>
+              <div class="footer-line">
+                <a href="enrollment">Enroll in Courses</a>
+              </div>
+              <div class="footer-line">
+                <a href="https://moodle.richmindale.com"
+                  >Participate in Classes</a
+                >
+              </div>
+              <div class="footer-line">
+                <a href="policies/registrar/cancellation.htm"
+                  >Cancellation &amp; Refund</a
+                >
+              </div>
+              <!-- still to confirm -->
+              <!-- <div class="footer-line"><a href="policies/admissions/index.htm">Admissions Policies</a></div>
+						<div class="footer-line"><a href="policies/academics/index.htm">Academic Policies</a></div> -->
+            </div>
+            <div class="footer-section">
+              <div class="footer-title">COMMON SERVICES</div>
+              <div class="footer-line">
+                <a href="students/orientation.htm"
+                  >View Orientation Materials</a
+                >
+              </div>
+              <div class="footer-line">
+                <a href="services/graduation">Apply for Graduation</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Request for Transcript</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/documents">Request for Documents</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/bankpayment">Request for Bank Details</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Transfer Credits</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/contact/complaints">Raise Complaints/Grievance</a>
+              </div>
+            </div>
+
+            <div class="footer-section">
+              <div class="footer-title">EXPLORE RICHMINDALE</div>
+              <div class="footer-line"><a href="index.htm">Home</a></div>
+              <div class="footer-line">
+                <a href="admissions/index.htm">Admissions</a>
+              </div>
+              <div class="footer-line"><a href="enrollment">Enrollment</a></div>
+              <div class="footer-line">
+                <a href="academics/index.htm">Academics</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions/catalog.htm">Catalog</a>
+              </div>
+              <div class="footer-line">
+                <a href="media/index.htm">Media &amp; Events</a>
+              </div>
+              <div class="footer-line"><a href="about.htm">About Us</a></div>
+              <div class="footer-line"><a href="contact">Contact Us</a></div>
+              <div class="footer-line"><a href="faq.htm">FAQ</a></div>
+            </div>
+
+            <div class="footer-section">
+              <div class="footer-title">JOIN RICHMINDALE</div>
+              <div class="footer-line">
+                <a href="announcement.htm">Announcements</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Student Login</a>
+              </div>
+              <div class="footer-line">
+                <a href="nauLibrary.htm">Library</a>
+              </div>
+              <div class="footer-line"><a href="payment">Payments</a></div>
+              <div class="footer-line">
+                <a href="services/index.htm">Services</a>
+              </div>
+              <div class="footer-line">
+                <a href="research/index.htm">Research</a>
+              </div>
+              <div class="footer-line">
+                <a href="policies/index.htm">Policies</a>
+              </div>
+              <div class="footer-line">
+                <a href="alumni/index.htm">Alumni Events</a>
+              </div>
+              <div class="footer-line">
+                <a href="jobsearch.htm">Job Search</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fixed footer -->
+      <div class="footer-container-fixed">
+        <div class="page-container">
+          <div class="footer-wrapper">
+            <div class="footer-nav nowrap">
+              <a href="terms.htm" class="nowrap">Terms of Use</a>
+              <span class="sep">|</span>
+              <a href="privacy.htm" class="nowrap">Privacy Policy</a>
+            </div>
+            <div class="footer-copyright">
+              Copyright 2025 Richmindale College LLC
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<base href="../../">
+
+	<title>BBA Degree at Richmindale</title>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="icon" type="image/x-icon" href="favicon.ico" />
+	<link rel="stylesheet" href="css/default.css" />
+	<link rel="stylesheet" href="css/default_img.css" />
+
+	<link
+	rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+	/>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/icon" />
+
+	<script src="https://kit.fontawesome.com/471640a028.js" crossorigin="anonymous"></script>
+	<script>
+		function toggleMenu() {
+			element = document.getElementById("menu");
+			if (element.style.display == "block") element.style.display = "none";
+			else element.style.display = "block";
+		}
+		document.addEventListener("DOMContentLoaded", function () {
+			const toggleButton = document.getElementById("toggle-revisions");
+			const revisionSections = document.querySelectorAll(".revision-container");
+
+			if (toggleButton && revisionSections.length > 0) {
+				toggleButton.addEventListener("click", function () {
+					console.log("Toggle clicked"); // Debugging log
+
+					revisionSections.forEach(section => {
+						// Only toggle if it's NOT a desktop view on mobile
+						if (window.innerWidth > 520 || !section.classList.contains("view-desktop")) {
+							if (section.style.display === "none" || section.style.display === "") {
+								section.style.display = "grid"; // Grid for proper layout
+								toggleButton.innerText = "Show current course revision";
+							} else {
+								section.style.display = "none";
+								toggleButton.innerText = "Show previous course revisions";
+							}
+						}
+					});
+				});
+			} else {
+				console.error("Button or revision sections not found in the DOM.");
+			}
+		});
+	</script>
+	    <style>
+           /* Style for the additional description container */
+    .course-description {
+      display: none; /* Hidden by default */
+      padding: 10px;
+      border-top: 1px solid #ccc;
+      background-color: #f1f1f1;
+      margin-top: 5px;
+    }
+    .toggle-btn {
+      margin-top: 5px;
+      padding: 5px 10px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+    .toggle-btn:hover {
+      background-color: #0056b3;
+    }
+    </style>
+	<script>
+		function toggleAccordion() {
+      var desc = document.getElementById('extraDescription');
+      if (desc.style.display === 'block') {
+        desc.style.display = 'none';
+      } else {
+        desc.style.display = 'block';
+      }
+    }
+	</script>
+</head>
+
+<body>
+	<div class="header-container">
+		<div class="page-container">
+			<div class="main-header">
+
+				<div class="org">
+					<div class="logo-container">
+						<a href="index.htm">
+							<img src="img/richmindale100px.webp" alt="" class="logo"/>
+						</a>
+					</div>
+					<div class="org-name">Richmindale College</div>
+				</div>
+
+				<div class="top-nav">
+					<a href="rims/login">
+						<div><i class="fa fa-user"></i></div>
+						<div>Student Login</div>
+					</a>
+					<a href="announcement.htm">
+						<div><i class="fa fa-bullhorn"></i></div>
+						<div>Announcements</div>
+					</a>
+					<a href="/enrollment">
+						<div><i class="fa fa-check-square"></i></div>
+						<div>Enrollment</div>
+					</a>
+					<a href="payment">
+						<div><i class="fa fa-credit-card"></i></div>
+						<div>Payments</div>
+					</a>
+				</div>
+
+				<div class="top-nav-menu-icon right">
+					<a href="rims/login"><i class="fa fa-user" title="User Login"></i></a>
+					<a href="announcement.htm" class="nav-body-toggle-p"><i class="fa fa-bullhorn" title="Announcements"></i></a>
+					<a href="/enrollment" class="nav-body-toggle-p"><i class="fa fa-check-square" title="Enrollment"></i></a>
+					<a href="payment" class="nav-body-toggle-p"><i class="fa fa-credit-card" title="Payments"></i></a>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+	<!-- Navigation Menu -->
+	<div class="nav-container">
+		<div class="page-container">
+			<ul class="nav">
+				<li><a href="index.htm">Home</a></li>
+				<li><a href="admissions/index.htm">Admissions</a></li>
+				<li><a href="academics/index.htm">Academics</a></li>
+				<li><a href="admissions/catalog.htm">Catalog</a></li>
+				<li><a href="policies/index.htm">Policies</a></li>
+				<li><a href="services/index.htm">Services</a></li>
+				<li><a href="media/index.htm">Media &amp; Events</a></li>
+				<li><a href="contact">Contact Us</a></li>
+				<li><a href="alumni/index.htm">Alumni</a></li>
+				<li><a href="jobsearch.htm">Job Search</a></li>
+				<li><a href="faq.htm">FAQ</a></li>
+			</ul>
+		</div>
+	</div>
+
+	<!-- Center Navigation -->
+	<div class="nav-body">
+		<div class="page-container">
+			<div class="grid-2">
+				<ul class="nav-body-content">
+					<li><a href="admissions/index.htm">Admissions</a></li>
+					<li class="nav-body-toggle-p"><a href="academics/index.htm">Academics</a></li>
+					<li class="nav-body-toggle"><a href="admissions/catalog.htm">Catalog</a></li>
+					<li><a href="services/index.htm">Services</a></li>
+					<li><a href="payment">Payments</a></li>
+					<li class="nav-body-toggle"><a href="contact">Contact Us</a></li>
+					<li class="nav-body-toggle-p"><a href="faq.htm">FAQ</a></li>
+				</ul>
+				<div class="right">
+					<a onclick="javascript:toggleMenu()"><img class="nav-menu-icon" src="img/menu_dots.png" width="100%" alt="" title="Show Menu"/></a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Drop-down Menu -->
+	<div class="nav-container-dd" id="menu">
+		<div class="page-container">
+			<div class="item-icon-2a right">
+				<i class="fa fa-window-close cursor-hand" title="Close Menu"
+					onclick="javascript:toggleMenu()"></i>
+			</div>
+			<div class="nav-dd">
+				<div class="nav-dd-col">
+					<div class="nav-dd-item"><a href="index.htm">Home</a></div>
+					<div class="nav-dd-item"><a href="admissions/index.htm">Admissions</a></div>
+					<div class="nav-dd-item"><a href="enrollment">Enrollment</a></div>
+					<div class="nav-dd-item"><a href="academics/index.htm">Academics</a></div>
+					<div class="nav-dd-item"><a href="admissions/catalog.htm">Catalog</a></div>
+					<div class="nav-dd-item"><a href="media/index.htm">Media &amp; Events</a></div>
+					<div class="nav-dd-item"><a href="about.htm">About Us</a></div>
+					<div class="nav-dd-item"><a href="contact">Contact Us</a></div>
+					<div class="nav-dd-item"><a href="faq.htm">FAQ</a></div>
+				</div>
+				<div class="nav-dd-col">
+					<div class="nav-dd-item"><a href="rims/login" target="_blank">Student Login</a></div>
+					<div class="nav-dd-item"><a href="announcement.htm">Announcements</a></div>
+					<div class="nav-dd-item"><a href="rims/login">Library</a></div>
+					<div class="nav-dd-item"><a href="payment">Payments</a></div>
+					<div class="nav-dd-item"><a href="services/index.htm">Services</a></div>
+					<div class="nav-dd-item"><a href="research.htm">Research</a></div>
+					<div class="nav-dd-item"><a href="policies/index.htm">Policies</a></div>
+					<div class="nav-dd-item"><a href="alumni/index.htm">Alumni Events</a></div>
+					<div class="nav-dd-item"><a href="jobsearch.htm">Job Search</a></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="content-header">
+        <div class="degree-bg-img">
+			<div class="page-container">
+				<div class="page-header">
+					<!-- Main Page Title -->
+					Online BBA Degree
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<div class="page-path">
+		<div class="page-container">
+			<div class="lspacer-6">
+				<a href="index.htm">Home</a>
+				&raquo;
+				<a href="academics/index.htm">Academics</a>
+				&raquo;
+				<a href="academics/programs/index.htm">Programs</a>
+				&raquo;
+				<a href="academics/programs/bba.htm" class="nowrap">BBA Degree</a>
+			</div>
+		</div>
+	</div>
+
+	<div class="main-content">
+		<!-- Place your static Page here -->
+
+		<!-- ####################### -->
+
+		<div class="page-container">
+
+			<div class="lspacer vspacer">
+				<div class="page-title">
+					BACHELOR OF BUSINESS ADMINISTRATION
+				</div>
+				<div>BBA Degree, rev 0225 on February 1, 2025</div>
+				<div class="row more">
+					<span>View:</span>
+					<a href="academics/programs/bba_rev_4.htm">revision 1024</a>
+					<a href="academics/programs/bba_rev_3.htm">revision 0723</a>
+					<a href="academics/programs/bba_rev_2.htm">revision 0722</a>
+					<a href="academics/programs/bba_rev_1.htm">revision 0121</a>
+				</div>
+			</div>
+
+			<div class="content-container gap-row-2 vspacer">
+				<!-- Basic Information -->
+				<div class="item-container-block">
+					<div class="left">
+						<div class="grid-inline-2">
+							<!-- div class="item-icon-2"><span class="far fa-clipboard"></span></div -->
+							<div class="page-title item-descr">
+								Program Description
+							</div>
+						</div>
+						<div class="vspacer">
+							<p>
+								The Bachelor of Business Administration (BBA) online degree program of Richmindale College provides students with strong foundations in business. The program covers a comprehensive range of business disciplines such as operations management, human resource management, marketing, sales, accounting and finance, leadership and management, project management, and entrepreneurship. The program also adds strong emphasis on information systems as one of the essential tools in business.
+							</p>
+							<p>
+								The BBA program is designed to be simple and straightforward. It consists of 39 required courses equivalent to 120 credit units, 29 of which are core courses for 90 credit units (75%) and the remaining 10 are general (G) education courses for 30 credit units (25%). Students must take all 39 courses to complete the program. Optional elective courses are not introduced in the program; however, students may take additional courses from other Richmindale offerings if they want to explore other disciplines.
+							</p>
+							<p>
+								The BBA program normally takes 8 semesters for 120 credit units to complete.
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="item-container-block">
+					<div class="content-container-left gap-30x30">
+						<div class="list-item">
+							<div class="grid-2 min-width-280">
+								<div class="left">Estimated Total Cost:</div>
+								<div class="right">$ 13,300</div>
+								<div class="left">Total Credit Hours:</div>
+								<div class="right">120</div>
+								<div class="left">Total Number of Courses:</div>
+								<div class="right">39</div>
+								<div class="left">Total Duration, semesters:</div>
+								<div class="right">8</div>
+
+								<div class="more vspacer"><a href="admissions/catalog.htm">View catalog</a></div>
+							</div>
+						</div>
+
+						<div class="list-item">
+							<div class="grid-2 min-width-280">
+								<div class="grid-span-2 left more underline">COST ELEMENTS</div>
+								<div class="left">Admission Fee per application:</div>
+								<div class="grid-nogap-2">
+									<div>$</div>
+									<div class="right">100</div>
+								</div>
+								<div class="left">Tuition per credit unit:</div>
+								<div class="grid-nogap-2">
+									<div>$</div>
+									<div class="right">100</div>
+								</div>
+								<div class="left">Misc. Fee per credit unit:</div>
+								<div class="grid-nogap-2">
+									<div>$</div>
+									<div class="right">10</div>
+								</div>
+
+								<div class="more vspacer"><a href="admissions/bba/bba_cost.htm">View cost calculation</a></div>
+							</div>
+						</div>
+
+						<div class="list-item">
+							<div class="grid-2 min-width-280">
+								<div class="grid-span-2 left more underline">OTHER FEES (if applicable)</div>
+								<div class="left">Credit Transfer Evaluation Fee:</div>
+								<div class="grid-nogap-2">
+									<div>$</div>
+									<div class="right">75</div>
+								</div>
+								<div class="left">Document Request Fee:</div>
+								<div class="grid-nogap-2">
+									<div>$</div>
+									<div class="right">10</div>
+								</div>
+								<div class="left">Expedited Document Service Fee:</div>
+								<div class="grid-nogap-2">
+									<div>$</div>
+									<div class="right">10</div>
+								</div>
+
+								<div class="more vspacer"><a href="admissions/bba/bba_fees.htm">View tuition and fees</a></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+
+	<!-- List of Courses -->
+				<div class="item-container-block">
+					<div class="left">
+						<div>
+							<!-- div class="item-icon-2"><span class="fas fa-list"></span></div -->
+							<div class="page-title item-descr">Courses</div>
+							<button id="toggle-revisions" class="more padding-top-1 course-toggle-btn">Show previous course revisions</button>
+						</div>
+						<div class="course-grid cursor-default vspacer">
+							<!-- Course Header -->
+							<div class="grid-span-4 bg0 underline"></div>
+							<div class="more padding1 bg1 nowrap course-span">
+								Course Code, rev
+								<div class="view-mobile">Course Title</div>
+								<div class="view-mobile">Prerequisites (Preq)</div>
+							</div>
+							<div class="more padding1 bg1 view-desktop">Course Title</div>
+							<div class="more padding1 bg1 view-desktop">Prerequisites</div>
+							<div class="more padding1 bg1">Credits</div>
+
+							<!-- Semester 1 -->
+							<div class="grid-span-3 padding1 bg0 fg0">Semester 1</div>
+							<div class="padding1 bg0 fg0 right">15.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">BUS-101, rev 0225</div>
+								<div class="view-mobile"><a onclick="toggleAccordion()">Introduction to Business</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop"><a onclick="toggleAccordion()">Introduction to Business</a></div>
+							<div class="padding1 view-desktop">None</div>
+							<div class="padding1 right">3.0</div>
+    
+   						 	<!-- Extra description content -->
+	 						<div class="padding1 grid-span-4">
+								<div id="extraDescription" class="course-description">
+									This course provides a basic understanding of how business organizations operate in accordance with governing laws and regulations.
+									This course covers the basic types and forms of business; business registration, licensing, and tax requirements;
+									business frameworks, methodologies, and processes; business organization structures; and business functions and their roles and responsibilities.
+								</div>
+							</div>
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">ICT-101, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ICT101.htm">Introduction to Computers</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/ICT101.htm">Introduction to Computers</a></div>
+							<div class="padding1 view-desktop alt-row">None</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ICT-101, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/ICT101.htm">(G) Introduction to Computers</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/ICT101.htm">(G) Introduction to Computers</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;"></div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">ENG-101, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ENG101.htm">(G) English Composition I</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/ENG101.htm">(G) English Composition I</a></div>
+							<div class="padding1 view-desktop">None</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ENG-101, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/ENG101.htm">(G) English Composition I</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/ENG101.htm">(G) English Composition I</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;"></div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">MAT-101, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/MAT101.htm">(G) Mathematics in the Modern World</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/MAT101.htm">(G) Mathematics in the Modern World</a></div>
+							<div class="padding1 view-desktop alt-row">None</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">PSY-101, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/PSY101.htm">(G) General Psychology</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/PSY101.htm">(G) General Psychology</a></div>
+							<div class="padding1 view-desktop">None</div>
+							<div class="padding1 right">3.0</div>
+
+
+							<!-- Course Header -->
+							<div class="grid-span-4 bg0 underline"></div>
+							<div class="more padding1 bg1 nowrap course-span">
+								Course Code, rev
+								<div class="view-mobile">Course Title</div>
+								<div class="view-mobile">Prerequisites (Preq)</div>
+							</div>
+							<div class="more padding1 bg1 view-desktop">Course Title</div>
+							<div class="more padding1 bg1 view-desktop">Prerequisites</div>
+							<div class="more padding1 bg1">Credits</div>
+
+							<!-- Semester 2 -->
+							<div class="grid-span-3 padding1 bg0 fg0">Semester 2</div>
+							<div class="padding1 bg0 fg0 right">16.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">BUS-102, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS102.htm">Business Law</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/BUS102.htm">Business Law</a></div>
+							<div class="padding1 view-desktop">BUS-101</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-201, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/bus201.htm">Business Law</a></div>
+								<div class="view-mobile more row">Preq: BUS-102</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/bus201.htm">Business Law</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-102</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">TAX-101, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/TAX101.htm">Taxation</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/TAX101.htm">Taxation</a></div>
+							<div class="padding1 view-desktop alt-row">None</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ACC-201, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/ACC201.htm">Taxation</a></div>
+								<div class="view-mobile more row">Preq: ACC-101</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/ACC201.htm">Taxation</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">ACC-101</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">ICT-102, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ICT102.htm">Office Software Applications with Macros</a></div>
+								<div class="view-mobile more row">Preq: ICT-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/ICT102.htm">Office Software Applications with Macros</a></div>
+							<div class="padding1 view-desktop">ICT-101</div>
+							<div class="padding1 right">4.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ICT-104, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/ICT104.htm">(G) Office Software Applications with Macros</a></div>
+								<div class="view-mobile more row">Preq: ICT-101</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/ICT104.htm">(G) Office Software Applications with Macros</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">ICT-101</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">4.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">ENG-102, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ENG102.htm">(G) English Composition 2</a></div>
+								<div class="view-mobile more row">Preq: ENG-101</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/ENG102.htm">(G) English Composition 2</a></div>
+							<div class="padding1 view-desktop alt-row">ENG-101</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ENG-102, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/ENG102.htm">(G) English Composition II</a></div>
+								<div class="view-mobile more row">Preq: ENG-101</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/ENG102.htm">(G) English Composition II</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">ENG-101</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">MAT-102, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/MAT102.htm">(G) Probability and Statistics</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/MAT102.htm">(G) Probability and Statistics</a></div>
+							<div class="padding1 view-desktop">None</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">MAT-251, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/mat251.htm">(G) Probability and Statistics</a></div>
+								<div class="view-mobile more row">Preq: MAT-101</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/mat251.htm">(G) Probability and Statistics</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">MAT-101</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- Course Header -->
+							<div class="grid-span-4 bg0 underline"></div>
+							<div class="more padding1 bg1 nowrap course-span">
+								Course Code, rev
+								<div class="view-mobile">Course Title</div>
+								<div class="view-mobile">Prerequisites (Preq)</div>
+							</div>
+							<div class="more padding1 bg1 view-desktop">Course Title</div>
+							<div class="more padding1 bg1 view-desktop">Prerequisites</div>
+							<div class="more padding1 bg1">Credits</div>
+
+							<!-- Semester 3 -->
+							<div class="grid-span-3 padding1 bg0 fg0">Semester 3</div>
+							<div class="padding1 bg0 fg0 right">15.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">ACC-101, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ACC101.htm">Financial Accounting</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/ACC101.htm">Financial Accounting</a></div>
+							<div class="padding1 view-desktop">BUS-101</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">BUS-202, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS202.htm">Consumer Behavior</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/BUS202.htm">Consumer Behavior</a></div>
+							<div class="padding1 view-desktop alt-row">BUS-101</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-202, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/BUS202.htm">Consumer Behavior</a></div>
+								<div class="view-mobile more row">Preq: BUS-102</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/BUS202.htm">Consumer Behavior</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-102</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">BUS-203, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS203.htm">Organization Behavior</a></div>
+								<div class="view-mobile more row">Preq: BUS-102</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/BUS203.htm">Organization Behavior</a></div>
+							<div class="padding1 view-desktop">BUS-102</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-204, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS204.htm">Organizational Behavior</a></div>
+								<div class="view-mobile more row">Preq: BUS-201</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS204.htm">Organizational Behavior</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-201</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-205, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/bus205.htm">Marketing</a></div>
+								<div class="view-mobile more row">Preq: BUS-201, BUS-202</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/bus205.htm">Marketing</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-201, BUS-202</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">ICT-203, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ICT203.htm">Data Analysis and Reporting</a></div>
+								<div class="view-mobile more row">Preq: ICT-102</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/ICT203.htm">Data Analysis and Reporting</a></div>
+							<div class="padding1 view-desktop alt-row">ICT-102</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ICT-304, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/ICT304.htm">(G) Data Analytics</a></div>
+								<div class="view-mobile more row">Preq: ICT-104</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/ICT304.htm">(G) Data Analytics</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">ICT-104</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">COM-201, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/COM201.htm">(G) Purposive Communication</a></div>
+								<div class="view-mobile more row">Preq: ENG-102</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/COM201.htm">(G) Purposive Communication</a></div>
+							<div class="padding1 view-desktop">ENG-102</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">COM-201, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/COM201.htm">(G) Purposive Communication</a></div>
+								<div class="view-mobile more row">Preq: ENG-101</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/COM201.htm">(G) Purposive Communication</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">ENG-101</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- Course Header -->
+							<div class="grid-span-4 bg0 underline"></div>
+							<div class="more padding1 bg1 nowrap course-span">
+								Course Code, rev
+								<div class="view-mobile">Course Title</div>
+								<div class="view-mobile">Prerequisites (Preq)</div>
+							</div>
+							<div class="more padding1 bg1 view-desktop">Course Title</div>
+							<div class="more padding1 bg1 view-desktop">Prerequisites</div>
+							<div class="more padding1 bg1">Credits</div>
+
+							<!-- Semester 4 -->
+							<div class="grid-span-3 padding1 bg0 fg0">Semester 4</div>
+							<div class="padding1 bg0 fg0 right">15.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">ACC-201, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ACC201.htm">Financial Reports and Analysis</a></div>
+								<div class="view-mobile more row">Preq: ACC-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/ACC201.htm">Financial Reports and Analysis</a></div>
+							<div class="padding1 view-desktop">ACC-101</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ACC-301</div>
+								<div class="view-mobile"><a href="academics/courses/ACC301.htm">Strategic Cost Management</a></div>
+								<div class="view-mobile more row">Preq: ACC-101</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/ACC301.htm">Strategic Cost Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">ACC-101</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">BUS-204, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS204.htm">Marketing</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/BUS204.htm">Marketing</a></div>
+							<div class="padding1 view-desktop alt-row">BUS-101</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">FIN-101, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/FIN101.htm">Introduction to Finance</a></div>
+								<div class="view-mobile more row">Preq: ACC-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/FIN101.htm">Introduction to Finance</a></div>
+							<div class="padding1 view-desktop">ACC-101</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">FIN-301, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/fin301.htm">Fundamentals of Finance</a></div>
+								<div class="view-mobile more row">Preq: ECO-102</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/fin301.htm">Fundamentals of Finance</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">ECO-102</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">ECO-102, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ECO102.htm">Principles of Microeconomics</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/ECO102.htm">Principles of Microeconomics</a></div>
+							<div class="padding1 view-desktop alt-row">None</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ECO-102, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/ECO102.htm">Principles of Microeconomics</a></div>
+								<div class="view-mobile more row">Preq: BUS-111</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/ECO102.htm">Principles of Microeconomics</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-111</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">COM-202, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/COM202.htm">(G) Communication Strategies</a></div>
+								<div class="view-mobile more row">Preq: COM-201</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/COM202.htm">(G) Communication Strategies</a></div>
+							<div class="padding1 view-desktop">COM-201</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-102, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS102.htm">Business and Professional Ethics</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS102.htm">Business and Professional Ethics</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-101</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- Course Header -->
+							<div class="grid-span-4 row"></div>
+							<div class="grid-span-4 bg0 underline"></div>
+							<div class="more padding1 bg1 nowrap course-span">
+								Course Code, rev
+								<div class="view-mobile">Course Title</div>
+								<div class="view-mobile">Prerequisites (Preq)</div>
+							</div>
+							<div class="more padding1 bg1 view-desktop">Course Title</div>
+							<div class="more padding1 bg1 view-desktop">Prerequisites</div>
+							<div class="more padding1 bg1">Credits</div>
+
+							<!-- Semester 5 -->
+							<div class="grid-span-3 padding1 bg0 fg0">Semester 5</div>
+							<div class="padding1 bg0 fg0 right">15.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">BUS-301, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS301.htm">Operations Management</a></div>
+								<div class="view-mobile more row">Preq: COM-201</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/BUS301.htm">Operations Management</a></div>
+							<div class="padding1 view-desktop">COM-201</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-301, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS301.htm">Operations Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-204, ECO-102</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS301.htm">Operations Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-204, ECO-102</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">BUS-302, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS302.htm">Sales Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/BUS302.htm">Sales Management</a></div>
+							<div class="padding1 view-desktop alt-row">BUS-101</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg  padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-302, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS302.htm">Sales Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-204, BUS-205</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/BUS302.htm">Sales Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-204, BUS-205</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">ECO-103, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ECO103.htm">Principles of Macroeconomics</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/ECO103.htm">Principles of Macroeconomics</a></div>
+							<div class="padding1 view-desktop">None</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ECO-103, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/ECO103.htm">Principles of Macroeconomics</a></div>
+								<div class="view-mobile more row">Preq: BUS-111</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/ECO103.htm">Principles of Macroeconomics</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-111</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">PRJ-101, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/PRJ101.htm">Introduction to Project Management</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/PRJ101.htm">Introduction to Project Management</a></div>
+							<div class="padding1 view-desktop alt-row">None</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">PRJ-301, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/prj301.htm">Project Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-204</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/prj301.htm">Project Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-204</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">PHI-301, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/PHI301.htm">(G) Critical Thinking and Logic</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/PHI301.htm">(G) Critical Thinking and Logic</a></div>
+							<div class="padding1 view-desktop">None</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">PHI-101, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/phi101.htm">(G) Critical Thinking and Logic</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/phi101.htm">(G) Critical Thinking and Logic</a>
+							</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- Course Header -->
+							<div class="grid-span-4 row"></div>
+							<div class="grid-span-4 bg0 underline"></div>
+							<div class="more padding1 bg1 nowrap course-span">
+								Course Code, rev
+								<div class="view-mobile">Course Title</div>
+								<div class="view-mobile">Prerequisites (Preq)</div>
+							</div>
+							<div class="more padding1 bg1 view-desktop">Course Title</div>
+							<div class="more padding1 bg1 view-desktop">Prerequisites</div>
+							<div class="more padding1 bg1">Credits</div>
+
+							<!-- Semester 6 -->
+							<div class="grid-span-3 padding1 bg0 fg0">Semester 6</div>
+							<div class="padding1 bg0 fg0 right">15.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">ACC-301, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ACC301.htm">Managerial Accounting</a></div>
+								<div class="view-mobile more row">Preq: ACC-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/ACC301.htm">Managerial Accounting</a></div>
+							<div class="padding1 view-desktop">ACC-101</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">CDS-371, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/cds371.htm">(G) Data Analytics</a></div>
+								<div class="view-mobile more row">Preq: MAT-251, CDS-131</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/cds371.htm">(G) Data Analytics</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">MAT-251, CDS-131</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ACC-401, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/acc401.htm">Managerial Accounting</a></div>
+								<div class="view-mobile more row">Preq: ACC-101</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/acc401.htm">Managerial Accounting</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">ACC-101</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">BUS-303, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS303.htm">Human Resource Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/BUS303.htm">Human Resource Management</a></div>
+							<div class="padding1 view-desktop alt-row">BUS-101</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-303, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS303.htm">Human Resource Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-204</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg " style="display: none;">
+								<a href="academics/courses/BUS303.htm">Human Resource Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg " style="display: none;">BUS-204</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg " style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">BUS-304, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS304.htm">Product Development</a></div>
+								<div class="view-mobile more row">Preq: BUS-204</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/BUS304.htm">Product Development</a></div>
+							<div class="padding1 view-desktop">BUS-204</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-304, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS304.htm">Product Development</a></div>
+								<div class="view-mobile more row">Preq: BUS-205, BUS-301</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS304.htm">Product Development</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-205, BUS-301</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">BUS-305, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS305.htm">Supply Chain Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/BUS305.htm">Supply Chain Management</a></div>
+							<div class="padding1 view-desktop alt-row">BUS-101</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-306, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/bus306.htm">Supply Chain Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-301, BUS-302</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/bus306.htm">Supply Chain Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-301, BUS-302</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-371, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/bus371.htm">Business Intelligence</a></div>
+								<div class="view-mobile more row">Preq: BUS-111, CDS-371</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/bus371.htm">Business Intelligence</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-111, CDS-371</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">PSY-301, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/PSY301.htm">(G) Interpersonal Development</a></div>
+								<div class="view-mobile more row">Preq: PSY-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/PSY301.htm">(G) Interpersonal Development</a></div>
+							<div class="padding1 view-desktop">PSY-101</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-203, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS203.htm">Business Mathematics</a></div>
+								<div class="view-mobile more row">Preq: BUS-101, MAT-102</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS203.htm">Business Mathematics</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-101, MAT-102</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+
+							<!-- Course Header -->
+							<div class="grid-span-4 row"></div>
+							<div class="grid-span-4 bg0 underline"></div>
+							<div class="more padding1 bg1 nowrap course-span">
+								Course Code, rev
+								<div class="view-mobile">Course Title</div>
+								<div class="view-mobile">Prerequisites (Preq)</div>
+							</div>
+							<div class="more padding1 bg1 view-desktop">Course Title</div>
+							<div class="more padding1 bg1 view-desktop">Prerequisites</div>
+							<div class="more padding1 bg1">Credits</div>
+
+							<!-- Semester 7 -->
+							<div class="grid-span-3 padding1 bg0 fg0">Semester 7</div>
+							<div class="padding1 bg0 fg0 right">15.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">BUS-401, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS401.htm">Performance Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-303</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/BUS401.htm">Performance Management</a></div>
+							<div class="padding1 view-desktop">BUS-303</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-401, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS401.htm">Performance Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-203, BUS-303</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS401.htm">Performance Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-203, BUS-303</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">BUS-402, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS402.htm">Optimization and Decision-Making</a></div>
+								<div class="view-mobile more row">Preq: BUS-301</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/BUS402.htm">Optimization and Decision-Making</a></div>
+							<div class="padding1 view-desktop alt-row">BUS-301</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-402, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS402.htm">Optimization and Decision-Making</a></div>
+								<div class="view-mobile more row">Preq: BUS-305, BUS-306</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/BUS402.htm">Optimization and Decision-Making</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-305, BUS-306</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-111, rev 0121</div>
+								<div class="view-mobile"><a href="academics/courses/bus111.htm">Business Mathematics</a></div>
+								<div class="view-mobile more row">Preq: BUS-101, MAT-251</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/bus111.htm">Business Mathematics</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-101, MAT-251</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">BUS-403, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS403.htm">Global Business Strategies</a></div>
+								<div class="view-mobile more row">Preq: BUS-301</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/BUS403.htm">Global Business Strategies</a></div>
+							<div class="padding1 view-desktop">BUS-301</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-403, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS403.htm">Global Business Strategies</a></div>
+								<div class="view-mobile more row">Preq: BUS-303, BUS-306</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS403.htm">Global Business Strategies</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-303, BUS-306</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">BUS-404, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS404.htm">Contract Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-102</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/BUS404.htm">Contract Management</a></div>
+							<div class="padding1 view-desktop alt-row">BUS-102</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-405, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS405.htm">Strategic Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-402, BUS-404</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/BUS405.htm">Strategic Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-402, BUS-404</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">BUS-405, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/BUS405.htm">Banking and Financial Systems</a></div>
+								<div class="view-mobile more row">Preq: FIN-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/BUS405.htm">Banking and Financial Systems</a></div>
+							<div class="padding1 view-desktop">FIN-101</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-305, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS305.htm">Business Intelligence</a></div>
+								<div class="view-mobile more row">Preq: BUS-203, ICT-304</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS305.htm">Business Intelligence</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-203, ICT-304</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+							<!-- Course Header -->
+							<div class="grid-span-4 row"></div>
+							<div class="grid-span-4 bg0 underline"></div>
+							<div class="more padding1 bg1 nowrap course-span">
+								Course Code, rev
+								<div class="view-mobile">Course Title</div>
+								<div class="view-mobile">Prerequisites (Preq)</div>
+							</div>
+							<div class="more padding1 bg1 view-desktop">Course Title</div>
+							<div class="more padding1 bg1 view-desktop">Prerequisites</div>
+							<div class="more padding1 bg1">Credits</div>
+
+							<!-- Semester 8 -->
+							<div class="grid-span-3 padding1 bg0 fg0">Semester 8</div>
+							<div class="padding1 bg0 fg0 right">14.0</div>
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">ENT-405, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ent405.htm">Management Information Systems</a></div>
+								<div class="view-mobile more row">Preq: ICT-203, BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/ent405.htm">Management Information Systems</a></div>
+							<div class="padding1 view-desktop">ICT-203, BUS-101</div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ICT-406, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/ICT406.htm">Management Information Systems</a></div>
+								<div class="view-mobile more row">Preq: ICT-304</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/ICT406.htm">Management Information Systems</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">ICT-304</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">ENT-201, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/ENT201.htm">Entrepreneurship</a></div>
+								<div class="view-mobile more row">Preq: BUS-101</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/ENT201.htm">Entrepreneurship</a></div>
+							<div class="padding1 view-desktop alt-row">BUS-101</div>
+							<div class="padding1 right alt-row">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">ENT-401, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/ent401.htm">Entrepreneurship</a></div>
+								<div class="view-mobile more row">Preq: BUS-404</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/ent401.htm">Entrepreneurship</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-404</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span">
+								<div class="nowrap">LAM-201, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/LAM201.htm">(G) Leadership and Management</a></div>
+								<div class="view-mobile more row">Preq: None</div>
+							</div>
+							<div class="padding1 view-desktop"><a href="academics/courses/LAM201.htm">(G) Leadership and Management</a></div>
+							<div class="padding1 view-desktop"></div>
+							<div class="padding1 right">3.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-404, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/BUS404.htm">Leadership and Management</a></div>
+								<div class="view-mobile more row">Preq: BUS-303, BUS-305</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">
+								<a href="academics/courses/BUS404.htm">Leadership and Management</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-bg" style="display: none;">BUS-303, BUS-305</div>
+							<div class="revision-container padding1 right course-revision-bg" style="display: none;">3.0</div>
+
+
+							<!-- row -->
+							<div class="padding1 course-span alt-row">
+								<div class="nowrap">BUS-490, rev 0225</div>
+								<div class="view-mobile"><a href="academics/courses/bus490.htm">Capstone: Business Feasibility Study</a></div>
+								<div class="view-mobile more row">Preq: Final requirement</div>
+							</div>
+							<div class="padding1 view-desktop alt-row"><a href="academics/courses/bus490.htm">Capstone: Business Feasibility Study</a></div>
+							<div class="padding1 view-desktop alt-row">Final requirement</div>
+							<div class="padding1 right alt-row">5.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-490, rev 0722</div>
+								<div class="view-mobile"><a href="academics/courses/bus490.htm">Capstone: Business Feasibility Study</a></div>
+								<div class="view-mobile more row">Preq: BUS-402, BUS-404</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/bus490.htm">Capstone: Business Feasibility Study</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-402, BUS-404</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">5.0</div>
+
+							<!-- Revision Section -->
+							<div class="revision-container course-revision-alt-row-bg padding1 course-span" style="display: none;">
+								<div class="revision-container nowrap">BUS-491</div>
+								<div class="view-mobile"><a href="academics/courses/bus491.htm">Capstone: Business Feasibility Study</a></div>
+								<div class="view-mobile more row">Preq: BUS-432, BUS-433</div>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">
+								<a href="academics/courses/bus491.htm">Capstone: Business Feasibility Study</a>
+							</div>
+							<div class="revision-container padding1 view-desktop course-revision-alt-row-bg" style="display: none;">BUS-432, BUS-433</div>
+							<div class="revision-container padding1 right course-revision-alt-row-bg" style="display: none;">5.0</div>
+
+							<!-- Total Credit Hours -->
+							<div class="grid-span-3 padding1 bg0 fg0">Total Credit Hours</div>
+							<div class="padding1 bg0 fg0 right">120</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- End of Static Page -->
+	</div>
+
+
+
+
+	<div class="footer">
+		<div class="page-container">
+			<div class="footer-container">
+
+				<div class="grid-2 gap-30x30">
+					<div class="footer-section">
+						<div class="footer-title">
+							<a href="index.htm">RICHMINDALE COLLEGE LLC</a>
+						</div>
+						<div class="footer-line"><a href="contact">Contact Us</a></div>
+						<div class="footer-line">
+							<div class="grid-bullet-2">
+								<div style="margin-left:2px;"><span class="fas fa-map-marker-alt"></span></div>
+								<div>
+									&nbsp; 185 N. Apache Trail, Suite 1, Apache Junction<br/>
+									&nbsp; Arizona 85120, United States of America
+								</div>
+							</div>
+						</div>
+						<div class="footer-line">
+							<a href="mailto:info@richmindale.com">
+								<span class="grid-bullet-2">
+									<div><span class="fa fa-envelope"></span></div>
+									<div class="left">&nbsp; info@richmindale.com</div>
+								</span>
+							</a>
+						</div>
+						<div class="footer-line">
+							<div class="grid-bullet-2">
+								<div><span class="fas fa-phone"></span></div>
+								<div>&nbsp; Phone: +1 (928) 499-3936  /  +1 (602) 881-4176</div>
+							</div>
+						</div>
+						<div class="footer-line">&nbsp;</div>
+						<div class="footer-line">
+							Richmindale&reg;
+						</div>
+						<div class="footer-line">
+							Home of the rich minds.
+						</div>
+						<div class="footer-line">
+							Richmindale College LLC.
+							All rights reserved.
+						</div>
+					</div>
+
+					<div class="soc-med">
+						<a href="https://www.facebook.com/richmindale.us" title="www.facebook.com/richmindale.us"><span class="fab fa-facebook"></span></a>
+					</div>
+
+				</div>
+
+				<div class="grid-2 gap-30x30">
+					<div class="footer-section">
+						<div class="footer-title">QUICK ACCESS LINKS</div>
+						<div class="footer-line"><a href="academics/programs/index.htm">View Degree Programs</a></div>
+						<div class="footer-line"><a href="academics/courses/index.htm">View Courses</a></div>
+						<div class="footer-line"><a href="admissions/catalog.htm">View Catalog</a></div>
+						<div class="footer-line"><a href="rims/admissions">Apply for Admission</a></div>
+						<div class="footer-line"><a href="/enrollment">Enroll in Courses</a></div>
+						<div class="footer-line"><a href="https://moodle.richmindale.com" target="_blank">Participate in Classes</a></div>
+						<div class="footer-line"><a href="policies/registrar/cancellation.htm">Cancel &amp; Refund</a></div>
+					</div>
+					<div class="footer-section">
+						<div class="footer-title">COMMON SERVICES</div>
+						<div class="footer-line"><a href="policies/admissions/onboarding.htm">View Orientation Materials</a></div>
+						<div class="footer-line"><a href="rims/services/graduation">Apply for Graduation</a></div>
+						<div class="footer-line"><a href="rims/services/transcript">Request for Transcripts</a></div>
+						<div class="footer-line"><a href="rims/services/documents">Request for Documents</a></div>
+						<div class="footer-line"><a href="rims/services/bankpayment">Request for Bank Details</a></div>
+						<div class="footer-line"><a href="rims/login">Transfer Credits</a></div>
+						<div class="footer-line"><a href="rims/contact/complaints">Raise Complaints/Grievance</a></div>
+
+					</div>
+
+					<div class="footer-section">
+						<div class="footer-title">EXPLORE RICHMINDALE</div>
+						<div class="footer-line"><a href="index.htm">Home</a></div>
+						<div class="footer-line"><a href="admissions/index.htm">Admissions</a></div>
+						<div class="footer-line"><a href="/enrollment">Enrollment</a></div>
+						<div class="footer-line"><a href="academics/index.htm">Academics</a></div>
+						<div class="footer-line"><a href="admissions/catalog.htm">Catalog</a></div>
+						<div class="footer-line"><a href="media/index.htm">Media &amp; Events</a></div>
+						<div class="footer-line"><a href="about.htm">About Us</a></div>
+						<div class="footer-line"><a href="contact">Contact Us</a></div>
+						<div class="footer-line"><a href="faq.htm">FAQ</a></div>
+					</div>
+
+					<div class="footer-section">
+						<div class="footer-title">JOIN RICHMINDALE</div>
+						<div class="footer-line"><a href="announcement.htm">Announcements</a></div>
+						<div class="footer-line"><a href="rims/login">Student Login</a></div>
+						<div class="footer-line"><a href="rims/login">Library</a></div>
+						<div class="footer-line"><a href="payment">Payments</a></div>
+						<div class="footer-line"><a href="services/index.htm">Services</a></div>
+						<div class="footer-line"><a href="rims/login">Research</a></div>
+						<div class="footer-line"><a href="policies/index.htm">Policies</a></div>
+						<div class="footer-line"><a href="alumni/index.htm">Alumni Events</a></div>
+						<div class="footer-line"><a href="jobsearch.htm">Job Search</a></div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Fixed footer -->
+		<div class="footer-container-fixed">
+			<div class="page-container">
+				<div class="footer-wrapper">
+					<div class="footer-nav nowrap">
+						<a href="terms.htm" class="nowrap">Terms of Use</a>
+						<span class="sep">|</span>
+						<a href="privacy.htm" class="nowrap">Privacy Policy</a>
+					</div>
+					<div class="footer-copyright">Copyright 2025 Richmindale College LLC</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+</body>
+
+</html>

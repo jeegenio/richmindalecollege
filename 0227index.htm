@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<base href="./">
+
+	<title>Richmindale - Home of Rich Minds</title>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" type="image/x-icon" href="favicon.ico">
+	<link rel="stylesheet" href="css/default.css">
+	<link rel="stylesheet" href="css/default_img.css">
+	
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/icon">
+
+	<script src="https://kit.fontawesome.com/471640a028.js" crossorigin="anonymous"></script>
+	<script>
+		function toggleMenu()
+		{
+			element = document.getElementById("menu");
+			if (element.style.display == "block")
+				element.style.display = "none";
+			else
+				element.style.display = "block";
+		}
+	</script>
+	
+</head>
+
+<body>
+	<div class="header-container">
+		<div class="page-container">
+			<div class="main-header">
+				<div class="org">
+					<div class="logo-container"><a href="index.htm"><img src="img/richmindale100px.webp" alt="" class="logo"></a></div>
+					<div class="org-name">Richmindale College</div>
+				</div>
+
+				<div class="top-nav">
+					<a href="rims/login">
+						<div><i class="fa fa-user"></i></div>
+						<div>Student Login</div>
+					</a>
+					<a href="announcement.htm">
+						<div><i class="fa fa-bullhorn"></i></div>
+						<div>Announcements</div>
+					</a>
+					<a href="/enrollment">
+						<div><i class="fa fa-check-square"></i></div>
+						<div>Enrollment</div>
+					</a>
+					<a href="payment">
+						<div><i class="fa fa-credit-card"></i></div>
+						<div>Payments</div>
+					</a>
+				</div>
+
+				<div class="top-nav-menu-icon right">
+					<a href="rims/login"><i class="fa fa-user" title="User Login"></i></a>
+					<a href="announcement.htm" class="nav-body-toggle-p"><i class="fa fa-bullhorn" title="Announcements"></i></a>
+					<a href="/enrollment" class="nav-body-toggle-p"><i class="fa fa-check-square" title="Enrollment"></i></a>
+					<a href="payment" class="nav-body-toggle-p"><i class="fa fa-credit-card" title="Payments"></i></a>
+				</div>
+
+			</div>
+		</div>
+		
+	</div>
+	
+	
+	<!-- Navigation Menu -->
+	<div class="nav-container">
+		<div class="page-container">
+			<ul class="nav">
+				<li><a href="index.htm">Home</a></li>
+				<li><a href="admissions/index.htm">Admissions</a></li>
+				<li><a href="academics/index.htm">Academics</a></li>
+				<li><a href="admissions/catalog.htm">Catalog</a></li>
+				<li><a href="policies/index.htm">Policies</a></li>
+				<li><a href="services/index.htm">Services</a></li>
+				<li><a href="media/index.htm">Media &amp; Events</a></li>
+				<li><a href="contact">Contact Us</a></li>
+				<li><a href="alumni/index.htm">Alumni</a></li>
+				<li><a href="jobsearch.htm">Job Search</a></li>
+				<li><a href="faq.htm">FAQ</a></li>
+			</ul>
+		</div>
+	</div>
+	
+
+	<!-- Center Navigation -->
+	<div class="nav-body">
+		<div class="page-container">
+			<div class="grid-2">
+				<ul class="nav-body-content">
+					<li><a href="admissions/index.htm">Admissions</a></li>
+					<li class="nav-body-toggle-p"><a href="academics/index.htm">Academics</a></li>
+					<li class="nav-body-toggle"><a href="admissions/catalog.htm">Catalog</a></li>
+					<li><a href="services/index.htm">Services</a></li>
+					<li><a href="payment">Payments</a></li>
+					<li class="nav-body-toggle"><a href="contact">Contact Us</a></li>
+					<li class="nav-body-toggle-p"><a href="faq.htm">FAQ</a></li>
+				</ul>
+				<div class="right">
+					<a onclick="javascript:toggleMenu()"><img class="nav-menu-icon" src="img/menu_dots.png" width="100%" alt="" title="Show Menu"/></a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	
+	<!-- Drop-down Menu -->
+	<div class="nav-container-dd" id="menu">
+		<div class="page-container">
+			<div class="item-icon-2a right">
+				<i class="fa fa-window-close cursor-hand" title="Close Menu"
+					onclick="javascript:toggleMenu()"></i>
+			</div>
+			<div class="nav-dd">
+				<div class="nav-dd-col">
+					<div class="nav-dd-item"><a href="index.htm">Home</a></div>
+					<div class="nav-dd-item"><a href="admissions/index.htm">Admissions</a></div>
+					<div class="nav-dd-item"><a href="enrollment">Enrollment</a></div>
+					<div class="nav-dd-item"><a href="academics/index.htm">Academics</a></div>
+					<div class="nav-dd-item"><a href="admissions/catalog.htm">Catalog</a></div>
+					<div class="nav-dd-item"><a href="media/index.htm">Media &amp; Events</a></div>
+					<div class="nav-dd-item"><a href="about.htm">About Us</a></div>
+					<div class="nav-dd-item"><a href="contact">Contact Us</a></div>
+					<div class="nav-dd-item"><a href="faq.htm">FAQ</a></div>
+				</div>
+				<div class="nav-dd-col">
+					<div class="nav-dd-item"><a href="rims/login" target="_blank">Student Login</a></div>
+					<div class="nav-dd-item"><a href="announcement.htm">Announcements</a></div>
+					<div class="nav-dd-item"><a href="rims/login">Library</a></div>
+					<div class="nav-dd-item"><a href="payment">Payments</a></div>
+					<div class="nav-dd-item"><a href="services/index.htm">Services</a></div>
+					<div class="nav-dd-item"><a href="research.htm">Research</a></div>
+					<div class="nav-dd-item"><a href="policies/index.htm">Policies</a></div>
+					<div class="nav-dd-item"><a href="alumni/index.htm">Alumni Events</a></div>
+					<div class="nav-dd-item"><a href="jobsearch.htm">Job Search</a></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+
+	<div class="body-bg-img">
+		<div class="page-container">
+			<div class="page-header">
+				<!-- Main Page Title -->
+				
+			</div>
+		</div>
+	</div>
+
+
+	<!-- Online Degrees: Admissions -->
+	<div class="admission-container">
+		<div class="page-container">
+			<div>
+				<div class="admission-degrees">
+					<div class="admission-title">Online Degrees</div>
+					<select name="block">
+						<option value="">-- Select a Degree --</option>
+						<option value="BBA">Bachelor of Business Administration</option>
+						<option value="BBIT">Bachelor of Business Information Technology</option>
+						<option value="BSCS">Bachelor of Science in Computer Science</option>
+						<option value="MBA">Master of Business Administration</option>
+						<option value="MEM">Master of Education in Educational Management</option>
+					</select>
+					<div class="flex-container admission-button">
+						<div class="course-dropdown-btn">
+							<a href="rims/admissions" >
+								<div>
+									Apply for Admission
+								</div>
+							</a>
+						</div>
+						<div class="link-light link-text-padding"><a href="admissions/catalog.htm">View catalog</a></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+		
+	<div class="main-content">
+
+		<div class="page-container">
+	
+		<!-- Place your static Page here -->
+
+			<!-- ####################### -->
+			
+			<div class="page-title center vspacer">ANNOUNCEMENT</div>
+			<div class="page-content">
+				<div><i class="fa fa-bullhorn"></i></div>
+				The Spring 2025 semester classes for the existing cohorts
+				are scheduled to start on February 24, 2025.
+				<p>
+				<div><i class="fa fa-bullhorn"></i></div>
+				The final exams of the Fall 2024 semester students are scheduled
+				on February 1, 2025. 
+				<p>
+
+				<div class="more"><a href="announcement.htm">Go to Announcements page</a></div>
+			</div>
+			
+			<div class="content-container-justify gap-30x30">
+				<div class="item-container">
+					<div class="item-icon-2"><i class="fa fa-book"></i></div>
+					<li><a href="admissions/catalog.htm">Academic Catalog</a></li>
+					<p>
+					The Academic Catalog contains the degree programs, tuition and fees,
+					admission policies, cancellation and refund policies,
+					and other important policies of Richmindale College.
+					Prospective students are required to read the catalog
+					before applying for admission.
+					<p>
+					<div class="more"><a href="admissions/catalog.htm">View catalog</a></div>
+					<div class="more"><a href="academics/programs/index.htm">View degree programs and fees</a></div>
+					<div class="more"><a href="policies/index.htm">View policies</a></div>
+				</div>
+				<div class="item-container">
+					<div class="item-icon-2"><span class="fa fa-bars"></span></div>
+					<li><a href="academics/programs/index.htm">Degree Programs</a></li>
+					<p>
+					Richmindale College is approved by the <a href="https://ppse.az.gov/" target="_blank">Arizona State Board for Private Postsecondary Education (AZPPSE)</a> to offer three bachelor's degrees and two master's degrees related to business, technology, and education.
+					<p>
+					<div class="more"><a href="academics/programs/index.htm">View degree programs and fees</a></div>
+					<div class="more"><a href="academics/courses/index.htm">View courses</a></div>
+					<div class="more"><a href="https://ppse.az.gov/" target="_blank">Visit AZPPSE</a></div>
+				</div>
+				<div class="item-container">
+					<div class="item-icon-2"><span class="fa fa-pencil-square"></span></div>
+					<li><a href="rims/admissions">Apply for Admission</a></li>
+					<p>
+					When prospective students decide to join Richmindale College, the first step is to apply for admission.
+					It is important that admission applicants read the catalog to learn about the admission process and requirements.
+					<p>
+					<div class="more"><a href="rims/admissions">Apply for admission</a></div>
+					<div class="more"><a href="admissions/catalog.htm">View catalog</a></div>
+					<div class="more"><a href="policies/admissions/application.htm">View Admission Policy</a></div>
+					<div class="more"><a href="policies/registrar/cancellation.htm">View Cancellation and Refund Policy</a></div>
+				</div>
+
+				<div class="item-container">
+					<div class="item-icon-2"><span class="fa fa-check-square"></span></div>
+					<li><a href="/enrollment">Enroll in Courses</a></li>
+					<p>
+					When students are accepted into a degree program,
+					they can enroll in available classes through the Student Portal.
+					<p>
+					Students are required to login to the Student Portal to enroll.
+					<p>
+					<div class="more"><a href="/enrollment">Enroll in courses</a></div>
+					<div class="more"><a href="rims/login">Login to Student Portal</a></div>
+					<div class="more"><a href="policies/academics/courseEnrollment.htm">View Enrollment Policy</a></div>
+					<div class="more"><a href="academics/courses/index.htm">View courses</a></div>
+				</div>
+				<div class="item-container">
+					<div class="item-icon-2"><span class="fa fa-calendar-check-o"></span></div>
+					<li><a href="https://moodle.richmindale.com" target="_blank">Participate in Classes</a></li>
+					<p>
+					Richmindale College classes are asynchronous,
+					except for some activities that require student identity verification
+					where students need to be present in an online meeting
+					with a Richmindale representative.
+					<p>
+					Enrolled students are required to participate in classes
+					using Richmindale's online learning management system (LMS)
+					where students perform substantive activities.
+					<p>
+					<div class="more"><a href="https://moodle.richmindale.com" target="_blank">Login to LMS</a></div>
+					<div class="more"><a href="https://moodle.richmindale.com" target="_blank">Participate in classes</a></div>
+					<div class="more"><a href="policies/academics/attendance.htm">View Attendance Policy</a></div>
+					<div class="more"><a href="policies/academics/attendance.htm">View Participation Policy</a></div>
+					<div class="more"><a href="policies/academics/idverification.htm">View Student Identity Verification Policy</a></div>
+				</div>
+				<div class="item-container">
+					<div class="item-icon-2"><span class="fa fa-cogs"></span></div>
+					<li><a href="services/index.htm">Student Services</a></li>
+					<p>
+					Richmindale College offers student services to support
+					students' needs and help them succeed.
+					The services include but not limited to student orientation,
+					academic advisement, online library, certificate and transcripts
+					requisition, student success, and general services.
+					<p>
+					Feel free to contact us for more information.
+					<p>
+					<div class="more"><a href="services/index.htm">View student services</a></div>
+					<div class="more"><a href="policies/admissions/onboarding.htm">View orientation materials</a></div>
+					<div class="more"><a href="rims/login">Request documents</a></div>
+					<div class="more"><a href="rims/login">Visit online library</a></div>
+					<div class="more"><a href="contact">Contact us</a></div>
+				</div>
+
+			</div>
+
+
+
+
+		<!-- End of Static Page -->
+
+		</div>
+	</div>
+
+	
+	<div class="footer">
+		<div class="page-container">
+			<div class="footer-container">
+
+				<div class="grid-2 gap-30x30">
+					<div class="footer-section">
+						<div class="footer-title">
+							<a href="index.htm">RICHMINDALE COLLEGE LLC</a>
+						</div>
+						<div class="footer-line"><a href="contact">Contact Us</a></div>
+						<div class="footer-line">
+							<div class="grid-bullet-2">
+								<div style="margin-left:2px;"><span class="fas fa-map-marker-alt"></span></div>
+								<div>
+									&nbsp; 185 N. Apache Trail, Suite 1, Apache Junction<br/>
+									&nbsp; Arizona 85120, United States of America
+								</div>
+							</div>
+						</div>
+						<div class="footer-line">
+							<a href="mailto:info@richmindale.com">
+								<span class="grid-bullet-2">
+									<div><span class="fa fa-envelope"></span></div>
+									<div class="left">&nbsp; info@richmindale.com</div>
+								</span>
+							</a>
+						</div>
+						<div class="footer-line">
+							<div class="grid-bullet-2">
+								<div><span class="fas fa-phone"></span></div>
+								<div>&nbsp; Phone: +1 (928) 499-3936  /  +1 (602) 881-4176</div>
+							</div>
+						</div>
+						<div class="footer-line">&nbsp;</div>
+						<div class="footer-line">
+							Richmindale&reg;
+						</div>
+						<div class="footer-line">
+							Home of the rich minds.
+						</div>
+						<div class="footer-line">
+							Richmindale College LLC.
+							All rights reserved.
+						</div>
+					</div>
+
+					<div class="soc-med">
+						<a href="https://www.facebook.com/richmindale.us" title="www.facebook.com/richmindale.us"><span class="fab fa-facebook"></span></a>
+						<!-- a href="https://www.youtube.com/richmindale.us" title="www.youtube.com/richmindale.us"><span class="fa fa-youtube-square"></span></a -->
+					</div>
+
+				</div>
+
+				<div class="grid-2 gap-30x30">
+					<div class="footer-section">
+						<div class="footer-title">QUICK ACCESS LINKS</div>
+						<div class="footer-line"><a href="academics/programs/index.htm">View Degree Programs</a></div>
+						<div class="footer-line"><a href="academics/courses/index.htm">View Courses</a></div>
+						<div class="footer-line"><a href="admissions/catalog.htm">View Catalog</a></div>
+						<div class="footer-line"><a href="rims/admissions">Apply for Admission</a></div>
+						<div class="footer-line"><a href="/enrollment">Enroll in Courses</a></div>
+						<div class="footer-line"><a href="https://moodle.richmindale.com" target="_blank">Participate in Classes</a></div>
+						<div class="footer-line"><a href="policies/registrar/cancellation.htm">Cancel &amp; Refund</a></div>
+					</div>
+					<div class="footer-section">
+						<div class="footer-title">COMMON SERVICES</div>
+						<div class="footer-line"><a href="policies/admissions/onboarding.htm">View Orientation Materials</a></div>
+						<div class="footer-line"><a href="rims/services/graduation">Apply for Graduation</a></div>
+						<div class="footer-line"><a href="rims/services/transcript">Request for Transcripts</a></div>
+						<div class="footer-line"><a href="rims/services/documents">Request for Documents</a></div>
+						<div class="footer-line"><a href="rims/services/bankpayment">Request for Bank Details</a></div>
+						<div class="footer-line"><a href="rims/login">Transfer Credits</a></div>
+						<div class="footer-line"><a href="rims/contact/complaints">Raise Complaints/Grievance</a></div>
+
+					</div>
+
+					<div class="footer-section">
+						<div class="footer-title">EXPLORE RICHMINDALE</div>
+						<div class="footer-line"><a href="index.htm">Home</a></div>
+						<div class="footer-line"><a href="admissions/index.htm">Admissions</a></div>
+						<div class="footer-line"><a href="/enrollment">Enrollment</a></div>
+						<div class="footer-line"><a href="academics/index.htm">Academics</a></div>
+						<div class="footer-line"><a href="admissions/catalog.htm">Catalog</a></div>
+						<div class="footer-line"><a href="media/index.htm">Media &amp; Events</a></div>
+						<div class="footer-line"><a href="about.htm">About Us</a></div>
+						<div class="footer-line"><a href="contact">Contact Us</a></div>
+						<div class="footer-line"><a href="faq.htm">FAQ</a></div>
+					</div>
+
+					<div class="footer-section">
+						<div class="footer-title">JOIN RICHMINDALE</div>
+						<div class="footer-line"><a href="announcement.htm">Announcements</a></div>
+						<div class="footer-line"><a href="rims/login">Student Login</a></div>
+						<div class="footer-line"><a href="rims/login">Library</a></div>
+						<div class="footer-line"><a href="payment">Payments</a></div>
+						<div class="footer-line"><a href="services/index.htm">Services</a></div>
+						<div class="footer-line"><a href="rims/login">Research</a></div>
+						<div class="footer-line"><a href="policies/index.htm">Policies</a></div>
+						<div class="footer-line"><a href="alumni/index.htm">Alumni Events</a></div>
+						<div class="footer-line"><a href="jobsearch.htm">Job Search</a></div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+
+		<!-- Fixed footer -->
+		<div class="footer-container-fixed">
+			<div class="page-container">
+				<div class="footer-wrapper">
+					<div class="footer-nav nowrap">
+						<a href="terms.htm" class="nowrap">Terms of Use</a>
+						<span class="sep">|</span>
+						<a href="privacy.htm" class="nowrap">Privacy Policy</a>
+					</div>
+					<div class="footer-copyright">Copyright 2025 Richmindale College LLC</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+</body>
+
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<base href="./">
+
+	<title>Payment and Financing Options at Richmindale</title>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="icon" type="image/x-icon" href="favicon.ico" />
+	<link rel="stylesheet" href="css/default.css" />
+	<link rel="stylesheet" href="css/default_img.css" />
+
+	<link
+	rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+	/>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/icon" />
+
+	<script src="https://kit.fontawesome.com/471640a028.js" crossorigin="anonymous"></script>
+	<script>
+		function toggleMenu() {
+			element = document.getElementById("menu");
+			if (element.style.display == "block") element.style.display = "none";
+			else element.style.display = "block";
+		}
+        document.addEventListener("DOMContentLoaded", function () {
+        if (window.location.hash) {
+            const target = document.querySelector(window.location.hash);
+            if (target) {
+            setTimeout(() => {
+                window.scrollTo({
+                top: target.offsetTop - 230, // Adjust based on header height
+                behavior: "smooth"
+                });
+            }, 100); // Small delay to ensure it runs after page load
+            }
+        }
+        });
+	</script>
+</head>
+
+<body>
+	<div class="header-container">
+		<div class="page-container">
+			<div class="main-header">
+
+				<div class="org">
+					<div class="logo-container">
+						<a href="index.htm">
+							<img src="img/richmindale100px.webp" alt="" class="logo"/>
+						</a>
+					</div>
+					<div class="org-name">Richmindale College</div>
+				</div>
+
+				<div class="top-nav">
+					<a href="rims/login">
+						<div><i class="fa fa-user"></i></div>
+						<div>Student Login</div>
+					</a>
+					<a href="announcement.htm">
+						<div><i class="fa fa-bullhorn"></i></div>
+						<div>Announcements</div>
+					</a>
+					<a href="rims/enrollment">
+						<div><i class="fa fa-check-square"></i></div>
+						<div>Enrollment</div>
+					</a>
+					<a href="payment">
+						<div><i class="fa fa-credit-card"></i></div>
+						<div>Payments</div>
+					</a>
+				</div>
+
+				<div class="top-nav-menu-icon right">
+					<a onclick="javascript:toggleMenu()"><img src="img/menu_icon.png" width="16" height="16" alt="" title="Menu"/></a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Navigation Menu -->
+	<div class="nav-container">
+		<div class="page-container">
+			<ul class="nav">
+				<li><a href="index.htm">Home</a></li>
+				<li><a href="admissions/index.htm">Admissions</a></li>
+				<li><a href="academics/index.htm">Academics</a></li>
+				<li><a href="admissions/catalog.htm">Catalog</a></li>
+				<li><a href="policies/index.htm">Policies</a></li>
+				<li><a href="services/index.htm">Services</a></li>
+				<li><a href="media/index.htm">Media &amp; Events</a></li>
+				<li><a href="contact">Contact Us</a></li>
+				<li><a href="alumni/index.htm">Alumni</a></li>
+				<li><a href="jobsearch.htm">Job Search</a></li>
+				<li><a href="faq.htm">FAQ</a></li>
+			</ul>
+		</div>
+	</div>
+
+	<!-- Center Navigation -->
+	<div class="nav-body">
+		<div class="page-container">
+			<div class="grid-2">
+				<ul class="nav-body-content">
+					<li><a href="admissions/index.htm">Admissions</a></li>
+					<li class="nav-body-toggle-p"><a href="academics/index.htm">Academics</a></li>
+					<li class="nav-body-toggle"><a href="admissions/catalog.htm">Catalog</a></li>
+					<li><a href="services/index.htm">Services</a></li>
+					<li><a href="payment">Payments</a></li>
+					<li class="nav-body-toggle"><a href="contact">Contact Us</a></li>
+					<li class="nav-body-toggle-p"><a href="faq.htm">FAQ</a></li>
+				</ul>
+				<div class="right">
+					<a onclick="javascript:toggleMenu()"><img class="nav-menu-icon" src="img/menu_dots.png" width="100%" alt="" title="Show Menu"/></a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Drop-down Menu -->
+	<div class="nav-container-dd" id="menu">
+		<div class="page-container">
+			<div class="item-icon-2a right">
+				<i class="fa fa-window-close cursor-hand" title="Close Menu"
+					onclick="javascript:toggleMenu()"></i>
+			</div>
+			<div class="nav-dd">
+				<div class="nav-dd-col">
+					<div class="nav-dd-item"><a href="index.htm">Home</a></div>
+					<div class="nav-dd-item"><a href="admissions/index.htm">Admissions</a></div>
+					<div class="nav-dd-item"><a href="rims/enrollment">Enrollment</a></div>
+					<div class="nav-dd-item"><a href="academics/index.htm">Academics</a></div>
+					<div class="nav-dd-item"><a href="admissions/catalog.htm">Catalog</a></div>
+					<div class="nav-dd-item"><a href="media/index.htm">Media &amp; Events</a></div>
+					<div class="nav-dd-item"><a href="about.htm">About Us</a></div>
+					<div class="nav-dd-item"><a href="contact">Contact Us</a></div>
+					<div class="nav-dd-item"><a href="faq.htm">FAQ</a></div>
+				</div>
+				<div class="nav-dd-col">
+					<div class="nav-dd-item"><a href="rims/login" target="_blank">Student Login</a></div>
+					<div class="nav-dd-item"><a href="announcement.htm">Announcements</a></div>
+					<div class="nav-dd-item"><a href="library/index.htm">Library</a></div>
+					<div class="nav-dd-item"><a href="payment">Payments</a></div>
+					<div class="nav-dd-item"><a href="services/index.htm">Services</a></div>
+					<div class="nav-dd-item"><a href="research.htm">Research</a></div>
+					<div class="nav-dd-item"><a href="policies/index.htm">Policies</a></div>
+					<div class="nav-dd-item"><a href="media/index.htm">Alumni Events</a></div>
+					<div class="nav-dd-item"><a href="jobsearch.htm">Job Search</a></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="content-header">
+		<div class="academics-bg-img">
+			<div class="page-container">
+				<div class="page-header">
+					<!-- Main Page Title -->
+					Payment and Financing Options
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<div class="page-path">
+		<div class="page-container">
+			<div class="lspacer-6">
+				<a href="index.htm">Home</a>
+                                &raquo;
+				<a href="/admissions/catalog.htm">Catalog</a>
+				&raquo;
+				<a href="/paymentOptions.htm">Payment and Financing Options</a>
+			</div>
+		</div>
+	</div>
+
+
+	<div class="main-content">
+		<!-- Place your static Page here -->
+
+		<!-- ####################### -->
+
+		<div class="page-container">
+
+			<div class="vspacer">
+
+				<div class="content-container-left gap-col-1 more row lspacer">
+					<!-- <div class="nowrap">Document No. ACA-1020</div>
+					<div class="nowrap">Revision No. 0421 on February 1, 2025</div> -->
+				</div>
+
+				<!-- Course Format and Access -->
+				<div class="item-container-block">
+                    <div class="page-title item-descr vspacer">
+						8.1. Payment Methods
+					</div>
+						<div class="vspacer">
+							Richmindale College accepts online payments using any of the major credit cards, bank deposits, cash, checks, or money orders. 
+                            To pay online, or for more details about payments,
+                             visit the Richmindale College website on Services > Payment, or copy and paste the link <a href="www.richmindale.com/payment" style="color: blue">www.richmindale.com/payment</a> in a web browser.
+						</div>
+                        <div class="vspacer">
+                            For more information, contact us through our website, or copy and paste the link <a href=" www.richmindale.com/contact" style="color: blue;"> www.richmindale.com/contact</a>.
+                        </div>
+                    <div class="page-title item-descr" id="terms-payment-section">
+						8.2. Terms of Payment
+					</div>
+						<div class="vspacer">
+							Richmindale College offers an installment plan to schedule fees in monthly payments.
+						</div>
+                        <div class="vspacer">
+							Student applicants pay a one-time admission fee upon admission application. If applicants apply for credit transfer, they also pay the credit transfer evaluation fee, 
+                            in addition to the admission fee, upon admission application. 
+                            See the Tuition and Fees section for more details about the fees; and Payment Methods section for more details about the payment options.
+						</div>
+                        <div class="vspacer">
+                            The total fee based on the number of credits enrolled in each semester is divided into 3 payments. 
+                            The first payment is due upon enrollment of courses. The remaining 2 payments are scheduled monthly for 2 months, 
+                            starting from the month when the semester classes start. The due date of each remaining payment is set on the last day of each month.
+                        </div>
+                        <div class="vspacer">
+                            Students should settle all their outstanding balance to be able to enroll in courses for the next semester. 
+                            Students should also pay the first installment of each semester before the semester classes start. 
+                            Richmindale reserves the right not to enroll students or not to allow students to attend classes due to missed payments based on the terms of payment specified in the enrollment agreement.
+                        </div>
+                    <div class="page-title item-descr vspacer" id="financial-section">
+						8.3. Financial Assistance
+					</div>
+						<div class="vspacer">
+							Richmindale College does not offer financial assistance. The school is not eligible for participation in the 
+                            Federal Student Aid (FSA) programs and cannot process a request or assist with a deferment of a Title IV school loan.
+						</div>
+                    <div class="page-title item-descr vspacer" id="loans-section">
+						8.4. Loans
+					</div>
+						<div class="vspacer">
+							Richmindale College does not provide any type of loan to students.
+						</div>		                        										
+                    <div class="page-title item-descr vspacer" id="scholarships-section">
+						8.5. Scholarships
+					</div>
+						<div class="vspacer">
+							Richmindale College does not provide any type of loan to students.
+						</div>	
+                    </div>
+			</div>
+		</div>
+
+		<!-- End of Static Page -->
+	</div>
+
+	<div class="footer">
+		<div class="page-container">
+			<div class="footer-container">
+
+				<div class="grid-2 gap-30x30">
+					<div class="footer-section">
+						<div class="footer-title">
+							<a href="index.htm">RICHMINDALE COLLEGE LLC</a>
+						</div>
+						<div class="footer-line"><a href="contact">Contact Us</a></div>
+						<div class="footer-line">
+							<div class="grid-bullet-2">
+								<div style="margin-left:2px;"><span class="fas fa-map-marker-alt"></span></div>
+								<div>
+									&nbsp; 185 N. Apache Trail, Suite 1, Apache Junction<br/>
+									&nbsp; Arizona 85120, United States of America
+								</div>
+							</div>
+						</div>
+						<div class="footer-line">
+							<a href="mailto:info@richmindale.com">
+								<span class="grid-bullet-2">
+									<div><span class="fa fa-envelope"></span></div>
+									<div class="left">&nbsp; info@richmindale.com</div>
+								</span>
+							</a>
+						</div>
+						<div class="footer-line">
+							<div class="grid-bullet-2">
+								<div><span class="fas fa-phone"></span></div>
+								<div>&nbsp; Phone: +1 (928) 499-3936  /  +1 (602) 881-4176</div>
+							</div>
+						</div>
+						<div class="footer-line">&nbsp;</div>
+						<div class="footer-line">
+							Richmindale&reg;
+						</div>
+						<div class="footer-line">
+							Home of the rich minds.
+						</div>
+						<div class="footer-line">
+							Richmindale College LLC.
+							All rights reserved.
+						</div>
+					</div>
+
+					<div class="soc-med">
+						<a href="https://www.facebook.com/richmindale.us" title="www.facebook.com/richmindale.us"><span class="fab fa-facebook"></span></a>
+						<a href="https://www.youtube.com/richmindale.us" title="www.youtube.com/richmindale.us"><span class="fa fa-youtube-square"></span></a>
+					</div>
+
+				</div>
+
+				<div class="grid-2 gap-30x30">
+					<div class="footer-section">
+						<div class="footer-title">QUICK ACCESS LINKS</div>
+						<div class="footer-line"><a href="academics/programs/index.htm">View Degree Programs</a></div>
+						<div class="footer-line"><a href="academics/courses/index.htm">View Courses</a></div>
+						<div class="footer-line"><a href="admissions/catalog.htm">View Catalog</a></div>
+						<div class="footer-line"><a href="rims/admissions">Apply for Admission</a></div>
+						<div class="footer-line"><a href="rims/enrollment">Enroll in Courses</a></div>
+						<div class="footer-line"><a href="https://moodle.richmindale.com">Participate in Classes</a></div>
+						<div class="footer-line"><a href="policies/registrar/cancellation.htm">Cancellation &amp; Refund</a></div>
+						<div class="footer-line"><a href="policies/admissions/index.htm">Admissions Policies</a></div>
+						<div class="footer-line"><a href="policies/academics/index.htm">Academic Policies</a></div>
+					</div>
+					<div class="footer-section">
+						<div class="footer-title">COMMON SERVICES</div>
+						<div class="footer-line"><a href="students/orientation.htm">View Orientation Materials</a></div>
+						<div class="footer-line"><a href="rims/services/graduation">Apply for Graduation</a></div>
+						<div class="footer-line"><a href="rims/login">Request for Transcript</a></div>
+						<div class="footer-line"><a href="rims/services/creditTransfer/complaint">Raise Complaints</a></div>
+						<div class="footer-line"><a href="rims/login">Request for Academic Advise </a></div>
+						<div class="footer-line"><a href="rims/login">Request for Transfer Credit</a></div>
+						<div class="footer-line"><a href="rims/login">Billing Request</a></div>
+						<div class="footer-line"><a href="rims/login">Access Academic Records</a></div>
+						<div class="footer-line"><a href="rims/login">Request for Documents and ID</a></div>
+
+					</div>
+
+					<div class="footer-section">
+						<div class="footer-title">EXPLORE RICHMINDALE</div>
+						<div class="footer-line"><a href="index.htm">Home</a></div>
+						<div class="footer-line"><a href="admissions/index.htm">Admissions</a></div>
+						<div class="footer-line"><a href="rims/enrollment">Enrollment</a></div>
+						<div class="footer-line"><a href="academics/index.htm">Academics</a></div>
+						<div class="footer-line"><a href="admissions/catalog.htm">Catalog</a></div>
+						<div class="footer-line"><a href="media/index.htm">Media &amp; Events</a></div>
+						<div class="footer-line"><a href="about.htm">About Us</a></div>
+						<div class="footer-line"><a href="contact">Contact Us</a></div>
+						<div class="footer-line"><a href="faq.htm">FAQ</a></div>
+					</div>
+
+					<div class="footer-section">
+						<div class="footer-title">JOIN RICHMINDALE</div>
+						<div class="footer-line"><a href="announcement.htm">Announcements</a></div>
+						<div class="footer-line"><a href="rims/login">Student Login</a></div>
+						<div class="footer-line"><a href="library/index.htm">Library</a></div>
+						<div class="footer-line"><a href="payment">Payments</a></div>
+						<div class="footer-line"><a href="services/index.htm">Services</a></div>
+						<div class="footer-line"><a href="research/index.htm">Research</a></div>
+						<div class="footer-line"><a href="policies/index.htm">Policies</a></div>
+						<div class="footer-line"><a href="alumni/index.htm">Alumni Events</a></div>
+						<div class="footer-line"><a href="jobsearch.htm">Job Search</a></div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+
+		<!-- Fixed footer -->
+		<div class="footer-container-fixed">
+			<div class="page-container">
+				<div class="footer-wrapper">
+					<div class="footer-nav nowrap">
+						<a href="terms.htm" class="nowrap">Terms of Use</a>
+						<span class="sep">|</span>
+						<a href="privacy.htm" class="nowrap">Privacy Policy</a>
+					</div>
+					<div class="footer-copyright">Copyright 2025 Richmindale College LLC</div>
+				</div>
+			</div>
+		</div>
+	</div>	
+</body>
+
+</html>

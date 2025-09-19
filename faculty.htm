@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <base href="./" />
+
+    <title>Faculty at Richmindale</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/default.css" />
+    <link rel="stylesheet" href="css/default_img.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon" />
+
+    <script type="module">
+      import { submenuToggle } from "./js/submenuToggle.js";
+      window.submenuToggle = submenuToggle;
+    </script>
+    <script
+      src="https://kit.fontawesome.com/471640a028.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      function toggleMenu() {
+        element = document.getElementById("menu");
+        if (element.style.display == "block") element.style.display = "none";
+        else element.style.display = "block";
+      }
+      document.addEventListener("DOMContentLoaded", function () {
+        if (window.location.hash) {
+          const target = document.querySelector(window.location.hash);
+          if (target) {
+            setTimeout(() => {
+              window.scrollTo({
+                top: target.offsetTop - 230, // Adjust based on header height
+                behavior: "smooth",
+              });
+            }, 100); // Small delay to ensure it runs after page load
+          }
+        }
+      });
+      let menuExpanded = false;
+    </script>
+  </head>
+
+  <body>
+    <div class="header-container">
+      <div class="page-container">
+        <div class="main-header">
+          <div class="org">
+            <div class="logo-container">
+              <a href="index.htm">
+                <img src="img/richmindale100px.webp" alt="" class="logo" />
+              </a>
+            </div>
+            <div class="org-name">Richmindale College</div>
+          </div>
+
+          <div class="top-nav">
+            <a href="rims/login">
+              <div><i class="fa fa-user"></i></div>
+              <div>Student Login</div>
+            </a>
+            <a href="announcement.htm">
+              <div><i class="fa fa-bullhorn"></i></div>
+              <div>Announcements</div>
+            </a>
+
+            <a href="payment">
+              <div><i class="fa fa-credit-card"></i></div>
+              <div>Payments</div>
+            </a>
+            <a href="/enrollment">
+              <div><i class="fa fa-check-square"></i></div>
+              <div>Verify</div>
+            </a>
+          </div>
+
+          <div class="top-nav-menu-icon right">
+            <a href="rims/login"
+              ><i class="fa fa-user" title="User Login"></i
+            ></a>
+            <a href="announcement.htm" class="nav-body-toggle-p"
+              ><i class="fa fa-bullhorn" title="Announcements"></i
+            ></a>
+            <a href="payment" class="nav-body-toggle-p"
+              ><i class="fa fa-credit-card" title="Payments"></i
+            ></a>
+            <a href="/enrollment" class="nav-body-toggle-p"
+              ><i class="fa fa-check-square" title="Verify"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <div class="nav-container">
+      <div class="page-container">
+        <ul class="nav">
+          <li><a href="index.htm">Home</a></li>
+          <li><a href="admissions/index.htm">Admissions</a></li>
+          <li><a href="academics/index.htm">Academics</a></li>
+          <li><a href="policies/index.htm">Policies</a></li>
+          <li><a href="services/index.htm">Services</a></li>
+          <li><a href="media/index.htm">Media &amp; Events</a></li>
+          <li><a href="contact">Contact Us</a></li>
+          <li><a href="alumni/index.htm">Alumni</a></li>
+          <li><a href="jobsearch.htm">Job Search</a></li>
+          <li><a href="faq.htm">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Center Navigation -->
+    <div class="nav-body">
+      <div class="page-container">
+        <div class="grid-2">
+          <ul class="nav-body-content">
+            <li><a href="admissions/index.htm">Admissions</a></li>
+            <li class="nav-body-toggle-p">
+              <a href="academics/index.htm">Academics</a>
+            </li>
+            <li><a href="services/index.htm">Services</a></li>
+            <li><a href="payment">Payments</a></li>
+            <li class="nav-body-toggle"><a href="contact">Contact Us</a></li>
+            <li class="nav-body-toggle-p"><a href="faq.htm">FAQ</a></li>
+          </ul>
+          <div class="right">
+            <a onclick="javascript:toggleMenu()"
+              ><img
+                class="nav-menu-icon"
+                src="img/menu_dots.png"
+                width="100%"
+                alt=""
+                title="Show Menu"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drop-down Menu -->
+    <div class="nav-container-dd" id="menu">
+      <div class="page-container">
+        <div class="item-icon-2a right">
+          <i
+            class="fa fa-window-close cursor-hand"
+            title="Close Menu"
+            onclick="javascript:toggleMenu()"
+          ></i>
+        </div>
+        <div class="nav-dd">
+          <div class="nav-dd-col">
+            <div class="nav-dd-item"><a href="index.htm">Home</a></div>
+            <div class="nav-dd-item">
+              <a href="admissions/index.htm">Admissions</a>
+            </div>
+            <div class="nav-dd-item"><a href="enrollment">Enrollment</a></div>
+            <div class="nav-dd-item">
+              <a href="academics/index.htm">Academics</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="media/index.htm">Media &amp; Events</a>
+            </div>
+            <div class="nav-dd-item"><a href="about.htm">About Us</a></div>
+            <div class="nav-dd-item"><a href="contact">Contact Us</a></div>
+            <div class="nav-dd-item"><a href="faq.htm">FAQ</a></div>
+          </div>
+          <div class="nav-dd-col">
+            <div class="nav-dd-item">
+              <a href="rims/login" target="_blank">Student Login</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="announcement.htm">Announcements</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="nauLibrary.htm">Library</a>
+            </div>
+            <div class="nav-dd-item"><a href="payment">Payments</a></div>
+            <div class="nav-dd-item">
+              <a href="services/index.htm">Services</a>
+            </div>
+            <div class="nav-dd-item"><a href="research.htm">Research</a></div>
+            <div class="nav-dd-item">
+              <a href="policies/index.htm">Policies</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="media/index.htm">Alumni Events</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="jobsearch.htm">Job Search</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-header">
+      <div class="academics-bg-img">
+        <div class="page-container">
+          <div class="page-header">
+            <!-- Main Page Title -->
+            Faculty
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-path">
+      <div class="page-container sub-menu-container">
+        <div class="lspacer-6">
+          <a href="index.htm">Home</a>
+          &raquo;
+          <a href="admissions/catalog.htm">Catalog</a>
+          &raquo;
+          <a href="faculty.htm">Faculty</a>
+        </div>
+        <div class="sub-menu">
+          <!-- All menu items -->
+          <div class="sub-menu-item hidden-menu">
+            <a href="admissions/catalog.htm">Catalog</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="nauLibrary.htm">Library</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="rims/login">Request of Transcripts</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="academics/programs/index.htm">Degree Program</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="rims/admissions">Apply for Admission</a>
+          </div>
+          <div class="sub-menu-item hidden-menu no-border">
+            <a href="rims/grievance">Raise Complaints/Grievance</a>
+          </div>
+
+          <!-- 3-dot or close icon -->
+          <div
+            class="sub-menu-item.no-border dots-toggle"
+            onclick="submenuToggle()"
+          >
+            <i id="toggleIcon" class="fa fa-ellipsis-v"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <!-- Place your static Page here -->
+
+      <!-- ####################### -->
+
+      <div class="page-container">
+        <div class="vspacer">
+          <!-- Course Format and Access -->
+          <div class="item-container-block">
+            <div class="admin-container">
+              <!-- Governing Board Directors -->
+              <div class="section-title" id="masters-faculty">
+                23.1. Master’s and Bachelor’s Degree Programs
+              </div>
+              <div class="admin-table">
+                <div class="admin-row">
+                  <div class="admin-cell">Amparado, Gladys</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor in Business Administration, Ateneo De Davao
+                      University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Business Administration, St. Paul University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Business Administration Major in
+                      Marketing, Mindanao State University
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Biasong, Joy Kenneth</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy in Technology Management, Cebu
+                      Technological University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Education Major in Educational Administration
+                      and School Supervision, University of the Visayas
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Management Major in Human Resource Management,
+                      University of the Visayas
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master in Education Major in Special Education, Cebu State
+                      College of Science and Technology System
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master in Business Administration, Southwestern University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master in Public Administration, University of the Visayas
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Commerce Major in Business
+                      Administration, University of San Jose-Recoletos
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Accountancy, University of San
+                      Jose-Recoletos
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell">Blanco, Norman</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy in Public Administration, Cebu
+                      Technological University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Public Administration, Southwestern University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Computer Science, University of San
+                      Jose-Recoletos
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Burrus, Scott</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy - Psychology, Northcentral University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Arts - Applied Psychology, Golden Gate
+                      University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Arts - History of Art and Architecture,
+                      University of California, Santa Barbara
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Canda, Jeannet</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy in Development Administration,
+                      Philippine Christian University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Education in Educational Management, The
+                      University of Mindanao
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Arts in Education Major in Management, Holy
+                      Trinity College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Biology, Ateneo De Davao University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Nursing, Notre Dame of Dadiangas
+                      University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell">Gamao, Ariel</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor in Information Technology, Technological Institute
+                      of the Philippines
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy in Educational Management, Davao del
+                      Norte State College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Science in Information Science, University of
+                      Southeastern Philippines
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Computer Science, Holy Name
+                      University
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Pepito, Elnora Rose</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy in Educational Management, Emilio
+                      Aguinaldo College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Arts in Social and Industrial Psychology,
+                      University of San Jose-Recoletos
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Psychology, Southwestern University
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Perez, Ann Gloghienette</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Post-Doctoral in Strategic Management and Leadership,
+                      Philippine Christian University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy in Business Management and Finance,
+                      Philippine Christian University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Business Administration, Ateneo De Davao
+                      University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Accountancy, Ateneo De Davao
+                      University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell">Ramirez, Edgar</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy in Educational Management Major in
+                      Educational Leadership Emilio Aguinaldo College, Paco,
+                      Metro Manila, Philippines
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master in Educational Management Polytechnic University of
+                      the Philippines, Sta. Mesa, Metro Manila, Philippines
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Business Administration Rizal
+                      Technological University, Mandaluyong, Metro Manila,
+                      Philippines
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Sanido, Kenneth</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor in Management Major in Human Resource Management
+                      Notre Dame of Dadiangas University, General Santos City,
+                      Philippines
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master in Business Management Mindanao State University,
+                      Marawi City, Lanao del Sur, Philippines
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Business Administration Major in
+                      Management Mindanao State University, Marawi City, Lanao
+                      del Sur, Philippines
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Shaw, Melanie</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy in Education – Curriculum and
+                      Teaching, Northcentral University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education - Education Administration, Grand
+                      Canyon University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Science - School Counseling, University of West
+                      Alabama
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science - Liberal Studies and Music, Excelsior
+                      College
+                    </div>
+                  </div>
+                </div>
+
+                <!-- <div class="admin-row">
+                  <div class="admin-cell">Smith, Daniel</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy - Transactional Ethics in Latin
+                      American Region, Arizona State University
+                    </div>
+                  </div>
+                </div> -->
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Business Administration - Business Management,
+                      Arizona State University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>Master of Arts - Liberal Arts, Middlebury College</div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>Bachelor of Arts - Liberal Arts, Whitman College</div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Talboys, William</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Doctor of Philosophy - Education Administration/Student
+                      Affairs, Colorado State University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Business Administration - Business/Economics,
+                      University of Phoenix
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science - Agriculture Science/Biology,
+                      University of Wisconsin
+                    </div>
+                  </div>
+                </div>
+                <div class="section-title" id="bachelors-faculty">
+                  23.2. Bachelor’s Degree Programs
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell">Bautista, Maria Bernadette</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master in Information Technology, Technological University
+                      of the Philippines
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Computer Science, Manuel L. Quezon
+                      University
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Broce, Edwin Jr.</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education with Specialization in Advanced
+                      Teaching (Secondary School), University of the People
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Arts in Christian Education Major in Guidance
+                      and Counseling, West Visayas School of Theology
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Liberal Arts Major in English, West Visayas
+                      State University
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Butaslac, Junrhell</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Business Administration, Richmindale College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Arts in Philosophy, Tabor Hill College-OAD,
+                      Inc
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Cataraja, Gian Carlo</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master in Information Technology, Cebu Institute of
+                      Technology-University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Information Technology, University
+                      of Cebu
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Chan, Rolito Niño Jr</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Business Administration, Richmindale College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Chemical Engineering, Cebu
+                      Institute of Technology-University
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Cojo, Ma. Armae</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Elementary Education, Philippine Normal
+                      University-Visayas
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Delos Santos, Eva Naphiline</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Elementary Education Major in Special
+                      Education, Cebu Normal University
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">De Luna, Joey</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Secondary Education Major in Mathematics,
+                      Panpacific University
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Fabro, Jerald Glen</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Business Administration, Richmindale College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Information Technology, Urdaneta
+                      City University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Secondary Education, Urdaneta City University
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell">Flores, Sheryl May</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College, Arizona, United States
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Physical Therapy, Southwestern
+                      University, Cebu City, Philippines
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Maglente, Kassandra Cate</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College, Arizona, United States
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Mathematics, Polytechnic University
+                      of the Philippines, Manila, Philippines
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Martinez, Leslie</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College, Arizona, United States
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Secondary Education Major in Communication
+                      Arts (Filipino), Pangasinan State University, Pangasinan,
+                      Philippines
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-row">
+                  <div class="admin-cell">Poe, Marlon</div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Master of Education in Educational Management, Richmindale
+                      College, Arizona, United States
+                    </div>
+                  </div>
+                </div>
+                <div class="admin-row">
+                  <div class="admin-cell"></div>
+                  <div class="admin-cell">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                      Bachelor of Science in Psychology, University of San
+                      Carlos, Cebu City, Philippines
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- End of Static Page -->
+    </div>
+
+    <div class="footer">
+      <div class="page-container">
+        <div class="footer-container">
+          <div class="grid-2 gap-30x30">
+            <div class="footer-section">
+              <div class="footer-title">
+                <a href="index.htm">RICHMINDALE COLLEGE LLC</a>
+              </div>
+              <div class="footer-line"><a href="contact">Contact Us</a></div>
+              <div class="footer-line">
+                <div class="grid-bullet-2">
+                  <div style="margin-left: 2px">
+                    <span class="fas fa-map-marker-alt"></span>
+                  </div>
+                  <div>
+                    &nbsp; 185 N. Apache Trail, Suite 1, Apache Junction<br />
+                    &nbsp; Arizona 85120, United States of America
+                  </div>
+                </div>
+              </div>
+              <div class="footer-line">
+                <a href="mailto:info@richmindale.com">
+                  <span class="grid-bullet-2">
+                    <div><span class="fa fa-envelope"></span></div>
+                    <div class="left">&nbsp; info@richmindale.com</div>
+                  </span>
+                </a>
+              </div>
+              <div class="footer-line">
+                <div class="grid-bullet-2">
+                  <div><span class="fas fa-phone"></span></div>
+                  <div>&nbsp; Phone: +1 (928) 499-3936 / +1 (602) 881-4176</div>
+                </div>
+              </div>
+              <div class="footer-line">&nbsp;</div>
+              <div class="footer-line">Richmindale&reg;</div>
+              <div class="footer-line">Home of the rich minds.</div>
+              <div class="footer-line">
+                Richmindale College LLC. All rights reserved.
+              </div>
+            </div>
+
+            <div class="soc-med">
+              <a
+                href="https://www.facebook.com/richmindale.us"
+                title="www.facebook.com/richmindale.us"
+                ><span class="fab fa-facebook"></span
+              ></a>
+            </div>
+          </div>
+
+          <div class="grid-2 gap-30x30">
+            <div class="footer-section">
+              <div class="footer-title">QUICK ACCESS LINKS</div>
+              <div class="footer-line">
+                <a href="academics/programs/index.htm">View Degree Programs</a>
+              </div>
+              <div class="footer-line">
+                <a href="academics/courses/index.htm">View Courses</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions/catalog.htm">View Catalog</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions">Apply for Admission</a>
+              </div>
+              <div class="footer-line">
+                <a href="enrollment">Enroll in Courses</a>
+              </div>
+              <div class="footer-line">
+                <a href="https://moodle.richmindale.com"
+                  >Participate in Classes</a
+                >
+              </div>
+              <div class="footer-line">
+                <a href="policies/registrar/cancellation.htm"
+                  >Cancellation &amp; Refund</a
+                >
+              </div>
+              <!-- still to confirm -->
+              <!-- <div class="footer-line"><a href="policies/admissions/index.htm">Admissions Policies</a></div>
+						<div class="footer-line"><a href="policies/academics/index.htm">Academic Policies</a></div> -->
+            </div>
+            <div class="footer-section">
+              <div class="footer-title">COMMON SERVICES</div>
+              <div class="footer-line">
+                <a href="students/orientation.htm"
+                  >View Orientation Materials</a
+                >
+              </div>
+              <div class="footer-line">
+                <a href="services/graduation">Apply for Graduation</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Request for Transcript</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/documents">Request for Documents</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/bankpayment">Request for Bank Details</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Transfer Credits</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/contact/complaints">Raise Complaints/Grievance</a>
+              </div>
+            </div>
+
+            <div class="footer-section">
+              <div class="footer-title">EXPLORE RICHMINDALE</div>
+              <div class="footer-line"><a href="index.htm">Home</a></div>
+              <div class="footer-line">
+                <a href="admissions/index.htm">Admissions</a>
+              </div>
+              <div class="footer-line"><a href="enrollment">Enrollment</a></div>
+              <div class="footer-line">
+                <a href="academics/index.htm">Academics</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions/catalog.htm">Catalog</a>
+              </div>
+              <div class="footer-line">
+                <a href="media/index.htm">Media &amp; Events</a>
+              </div>
+              <div class="footer-line"><a href="about.htm">About Us</a></div>
+              <div class="footer-line"><a href="contact">Contact Us</a></div>
+              <div class="footer-line"><a href="faq.htm">FAQ</a></div>
+            </div>
+
+            <div class="footer-section">
+              <div class="footer-title">JOIN RICHMINDALE</div>
+              <div class="footer-line">
+                <a href="announcement.htm">Announcements</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Student Login</a>
+              </div>
+              <div class="footer-line">
+                <a href="nauLibrary.htm">Library</a>
+              </div>
+              <div class="footer-line"><a href="payment">Payments</a></div>
+              <div class="footer-line">
+                <a href="services/index.htm">Services</a>
+              </div>
+              <div class="footer-line">
+                <a href="research/index.htm">Research</a>
+              </div>
+              <div class="footer-line">
+                <a href="policies/index.htm">Policies</a>
+              </div>
+              <div class="footer-line">
+                <a href="alumni/index.htm">Alumni Events</a>
+              </div>
+              <div class="footer-line">
+                <a href="jobsearch.htm">Job Search</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fixed footer -->
+      <div class="footer-container-fixed">
+        <div class="page-container">
+          <div class="footer-wrapper">
+            <div class="footer-nav nowrap">
+              <a href="terms.htm" class="nowrap">Terms of Use</a>
+              <span class="sep">|</span>
+              <a href="privacy.htm" class="nowrap">Privacy Policy</a>
+            </div>
+            <div class="footer-copyright">
+              Copyright 2025 Richmindale College LLC
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

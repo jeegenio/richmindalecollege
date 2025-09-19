@@ -1,0 +1,293 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'Twemoji';
+    src: url('../fonts/twemoji.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('../fonts/barlow.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Barlow Bold';
+    src: url('../fonts/barlowb.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Barlow Condensed';
+    src: url('../fonts/barlowcond.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../fonts/lato.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Crimson';
+    src: url('../fonts/crimson.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Crimson Bold';
+    src: url('../fonts/crimson_b.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Noto Sans Regular';
+    src: url('../fonts/notosans.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Noto Sans Light';
+    src: url('../fonts/notosans_l.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Noto Sans Italic';
+    src: url('../fonts/notosans_i.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Noto Sans SemiBold';
+    src: url('../fonts/notosans_sb.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Noto Sans SemiBold Italic';
+    src: url('../fonts/notosans_sbi.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('../fonts/ptsans.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'PT Sans Italic';
+    src: url('../fonts/ptsansi.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'PT Sans Bold';
+    src: url('../fonts/ptsansb.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'PT Sans Bold Italic';
+    src: url('../fonts/ptsansbi.ttf') format('truetype');
+}
+
+*,
+:after,
+:before {
+    box-sizing: border-box
+}
+
+@media (prefers-reduced-motion:no-preference) {
+    :root {
+        scroll-behavior: smooth
+    }
+}
+
+body {
+    margin: 0;
+}
+
+ul {
+	list-style-type: none;
+	text-decoration: none;
+}
+
+.nowrap {
+	white-space: nowrap;
+}
+
+.sep {
+	color: #808080;
+	margin: 0 10px 0 8px;
+}
+
+.img-background {
+	padding-top: 64px;
+	background-color: #02050a;
+}
+
+.page-container {
+	width: 80%;
+	margin: 0 auto;
+}
+
+.header-container {
+	position: fixed;
+	top: 0;
+	left: 0;
+    background-color: #02050a !important; /* 37373d */
+	width: 100%; !important;
+	padding: 8px 0 2px 0;
+	z-index: 100;
+}
+
+.content-container {
+	margin-top: 105px;
+	padding: 0 5px;
+}
+
+.page-title-container {
+	position: sticky;
+	top: 104px;
+	height: 80px;
+	padding: 20px 0 0 0;
+	background-color: #ffffff;
+	cursor: default;
+}
+
+.page-title {
+    color: #4f0802 !important;
+    font-family: Noto Sans Light, Twemoji, Poppins, PT Sans, Lato, Crimson;
+    font-size: 1.2rem;
+    font-weight: 700;
+	padding: 4px 0px 5px 6px;
+	background: linear-gradient(90deg, #f8f0e8, #ffffff);
+	border-left: 2px solid #996633;
+	border-radius: 2px;
+}
+
+.main-header {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: space-between;
+	width: auto;
+	cursor: default;
+}
+
+.org {
+	display: grid;
+	grid-template-columns: auto auto;
+	cursor: default;
+}
+
+.logo-container {
+    width: 60px;
+}
+
+.logo {
+    width: 50px;
+    margin: 0 auto !important;
+}
+
+.org-name {
+    color: #e0e0e0 !important; /* f2b007 */
+    font-family: Noto Sans Light, Twemoji, Poppins, PT Sans, Lato, Crimson !important;
+    font-size: 1.3rem !important;
+    margin: auto 0 !important;
+	padding-bottom: 4px;
+    letter-spacing: 1px !important;
+	text-align: center;
+}
+
+.top-nav-icons {
+	display: none;
+	margin: auto 0;
+}
+
+.top-nav-icons a {
+	margin: 0 3px;
+    text-decoration: none !important;
+}
+
+.top-nav {
+	display: flex;
+    margin: auto 0 !important
+}
+
+.top-nav li a {
+    color: #e0e0e0 !important; /* ccee30 */
+    font-family: Noto Sans Light, Twemoji, Poppins, PT Sans, Lato, Crimson;
+    font-size: 1rem !important;
+    text-decoration: none !important;
+}
+
+.top-nav li:hover a {
+    color: #60d800 !important;
+}
+
+.nav-container {
+	position: sticky;
+	top: 64px;
+    width: 100% !important;
+    min-width: 100vw !important;
+    height: auto !important;
+	margin-top: 4px;
+	padding: 5px 0 3px 0;
+    background: #ccee30; /* linear-gradient(90deg, #ccf322, #01d800 /* #f6c802, #ff7d01 ); */
+    cursor: default !important;
+	z-index: 99;
+}
+
+.nav {
+    display: flex;
+	column-gap: 20px;
+    flex-wrap: wrap;
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.nav li {
+    padding: 2px !important;
+    display: list-item;
+    border-bottom: 2px solid transparent !important;
+	cursor: pointer !important;
+}
+
+.nav li a {
+    color: #4f0802 !important;
+    font-family: Noto Sans Light, Twemoji, Poppins, PT Sans, Lato, Crimson;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none !important;
+}
+
+.nav li:hover {
+	border-radius: 1px;
+    border-bottom: 2px solid #303030 !important /* 2a4d05 */
+}
+
+
+
+@media (max-width:1000px) {
+	
+	.page-container {
+		width: 90%;
+		margin: 0 auto;
+	}
+
+	.top-nav {
+		display: none;
+	}
+	
+	.top-nav-icons {
+		display: block;
+	}
+}
+
+@media (max-width:620px) {
+
+	.page-container {
+		width: 90%;
+		margin: 0 auto;
+	}
+
+	.org-name {
+		color: #f2b007 !important;
+		font-size: 1.6rem !important;
+		font-family: Noto Sans Light, Twemoji, Poppins, PT Sans, Lato, Crimson !important;
+		margin-top: 6px !important;
+		letter-spacing: 1px !important;
+		flex-grow: 6;
+	}
+
+}

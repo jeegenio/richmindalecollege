@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <base href="../../" />
+
+    <title>Grading Policy at Richmindale</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/default.css" />
+    <link rel="stylesheet" href="css/default_img.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon" />
+
+    <script type="module">
+      import { submenuToggle } from "../../js/submenuToggle.js";
+      window.submenuToggle = submenuToggle;
+    </script>
+    <script
+      src="https://kit.fontawesome.com/471640a028.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      function toggleMenu() {
+        element = document.getElementById("menu");
+        if (element.style.display == "block") element.style.display = "none";
+        else element.style.display = "block";
+      }
+
+      function applyAdmission() {
+        window.location.href = "https://www.richmindale.com/admissions";
+      }
+      let menuExpanded = false;
+    </script>
+  </head>
+
+  <body>
+    <div class="header-container">
+      <div class="page-container">
+        <div class="main-header">
+          <div class="org">
+            <div class="logo-container">
+              <a href="index.htm">
+                <img src="img/richmindale100px.webp" alt="" class="logo" />
+              </a>
+            </div>
+            <div class="org-name">Richmindale College</div>
+          </div>
+
+          <div class="top-nav">
+            <a href="login">
+              <div><i class="fa fa-user"></i></div>
+              <div>Student Login</div>
+            </a>
+            <a href="announcement.htm">
+              <div><i class="fa fa-bullhorn"></i></div>
+              <div>Announcements</div>
+            </a>
+            <a href="enrollment">
+              <div><i class="fa fa-check-square"></i></div>
+              <div>Enrollment</div>
+            </a>
+            <a href="payment">
+              <div><i class="fa fa-credit-card"></i></div>
+              <div>Payments</div>
+            </a>
+          </div>
+
+          <div class="top-nav-menu-icon right">
+            <a onclick="javascript:toggleMenu()"
+              ><img
+                src="img/menu_icon.png"
+                width="16"
+                height="16"
+                alt=""
+                title="Menu"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <div class="nav-container">
+      <div class="page-container">
+        <ul class="nav">
+          <li><a href="index.htm">Home</a></li>
+          <li><a href="admissions/index.htm">Admissions</a></li>
+          <li><a href="academics/index.htm">Academics</a></li>
+
+          <li><a href="policies/index.htm">Policies</a></li>
+          <li><a href="services/index.htm">Services</a></li>
+          <li><a href="media/index.htm">Media &amp; Events</a></li>
+          <li><a href="contact">Contact Us</a></li>
+          <li><a href="alumni/index.htm">Alumni</a></li>
+          <li><a href="jobsearch.htm">Job Search</a></li>
+          <li><a href="faq.htm">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Center Navigation -->
+    <div class="nav-body">
+      <div class="page-container">
+        <div class="grid-2">
+          <ul class="nav-body-content">
+            <li><a href="admissions/index.htm">Admissions</a></li>
+            <li class="nav-body-toggle-p">
+              <a href="academics/index.htm">Academics</a>
+            </li>
+
+            <li><a href="services/index.htm">Services</a></li>
+            <li><a href="payment">Payments</a></li>
+            <li class="nav-body-toggle"><a href="contact">Contact Us</a></li>
+            <li class="nav-body-toggle-p"><a href="faq.htm">FAQ</a></li>
+          </ul>
+          <div class="right">
+            <a onclick="javascript:toggleMenu()"
+              ><img
+                class="nav-menu-icon"
+                src="img/menu_dots.png"
+                width="100%"
+                alt=""
+                title="Show Menu"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drop-down Menu -->
+    <div class="nav-container-dd" id="menu">
+      <div class="page-container">
+        <div class="item-icon-2a right">
+          <i
+            class="fa fa-window-close cursor-hand"
+            title="Close Menu"
+            onclick="javascript:toggleMenu()"
+          ></i>
+        </div>
+        <div class="nav-dd">
+          <div class="nav-dd-col">
+            <div class="nav-dd-item"><a href="index.htm">Home</a></div>
+            <div class="nav-dd-item">
+              <a href="admissions/index.htm">Admissions</a>
+            </div>
+            <div class="nav-dd-item"><a href="enrollment">Enrollment</a></div>
+            <div class="nav-dd-item">
+              <a href="academics/index.htm">Academics</a>
+            </div>
+
+            <div class="nav-dd-item">
+              <a href="media/index.htm">Media &amp; Events</a>
+            </div>
+            <div class="nav-dd-item"><a href="about.htm">About Us</a></div>
+            <div class="nav-dd-item"><a href="contact">Contact Us</a></div>
+            <div class="nav-dd-item"><a href="faq.htm">FAQ</a></div>
+          </div>
+          <div class="nav-dd-col">
+            <div class="nav-dd-item">
+              <a href="rims/login" target="_blank">Student Login</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="announcement.htm">Announcements</a>
+            </div>
+            <div class="nav-dd-item"><a href="nauLibrary.htm">Library</a></div>
+            <div class="nav-dd-item"><a href="payment">Payments</a></div>
+            <div class="nav-dd-item">
+              <a href="services/index.htm">Services</a>
+            </div>
+            <div class="nav-dd-item"><a href="research.htm">Research</a></div>
+            <div class="nav-dd-item">
+              <a href="policies/index.htm">Policies</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="media/index.htm">Alumni Events</a>
+            </div>
+            <div class="nav-dd-item">
+              <a href="jobsearch.htm">Job Search</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-header">
+      <div class="academics-bg-img">
+        <div class="page-container">
+          <div class="page-header">
+            <!-- Main Page Title -->
+            Grading Policy
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-path">
+      <div class="page-container sub-menu-container">
+        <div class="lspacer-6">
+          <a href="index.htm">Home</a>
+          &raquo;
+          <a href="policies/index.htm">Policies</a>
+          &raquo;
+          <a href="policies/academics/grading.htm">Grading Policy</a>
+        </div>
+        <div class="sub-menu">
+          <!-- All menu items -->
+          <div class="sub-menu-item hidden-menu">
+            <a href="admissions/catalog.htm">Catalog</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="nauLibrary.htm">Library</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="rims/login">Request of Transcripts</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="academics/programs/index.htm">Degree Program</a>
+          </div>
+          <div class="sub-menu-item hidden-menu">
+            <a href="rims/admissions">Apply for Admission</a>
+          </div>
+          <div class="sub-menu-item hidden-menu no-border">
+            <a href="rims/grievance">Raise Complaints/Grievance</a>
+          </div>
+
+          <!-- 3-dot or close icon -->
+          <div
+            class="sub-menu-item.no-border dots-toggle"
+            onclick="submenuToggle()"
+          >
+            <i id="toggleIcon" class="fa fa-ellipsis-v"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <!-- Place your static Page here -->
+
+      <!-- ####################### -->
+
+      <div class="page-container">
+        <div class="vspacer">
+          <div class="content-container-left gap-col-1 more row lspacer">
+            <div class="nowrap">Document No. ACA-1029</div>
+            <div class="nowrap">Revision No. 2502 on Feb 1, 2025</div>
+          </div>
+
+          <!-- Course Format and Access -->
+          <div class="item-container-block">
+            <div class="page-title item-descr">1. Purpose</div>
+            <div class="vspacer">
+              This policy specifies the credits per semester required from
+              Richmindale College Students. This policy requires oversight by
+              persons academically qualified to make necessary judgements.
+            </div>
+
+            <div class="page-title item-descr vspacer">2. Scope</div>
+            <div class="vspacer">
+              This policy applies to all Richmindale students.
+            </div>
+
+            <div class="page-title item-descr vspacer">3. Policy</div>
+
+            <div class="vspacer">
+              All student work is submitted in the virtual classroom of
+              Richmindale&rsquo;s learning management system. Faculty members
+              assign individual assignment grades as well as course grades
+              directly through the learning management system in the virtual
+              classroom and/or the student portal.
+            </div>
+
+            <div class="vspacer">
+              <b>Term GPA</b> is the Grade Point Average calculated based on the
+              courses completed during a semester.
+            </div>
+
+            <div class="vspacer">
+              <b>Cumulative GPA</b> is the Grade Point Average calculated based
+              on all completed courses counted towards the completion of a
+              degree requirement at the school. It does not include grades
+              assigned on transferred credits from other institutions.
+            </div>
+
+            <div class="vspacer">
+              The final course grade is submitted by faculty within 5 business
+              days from the scheduled end date of each semester.
+            </div>
+
+            <div class="emphasize vspacer">Grading Scale</div>
+
+            <div class="vspacer">
+              The following grading scale is adopted for use in all courses,
+              except those that are transferred from other institutions.
+            </div>
+
+            <div class="grid-4 vspacer">
+              <div class="emphasize underline center">Grade</div>
+              <div class="emphasize underline left">Equivalent</div>
+              <div class="emphasize underline center">Quality Points</div>
+              <div class="emphasize underline center">Grade Scale</div>
+
+              <div class="center">A</div>
+              <div class="left">Excellent</div>
+              <div class="center">4.00</div>
+              <div class="center">90 to 100</div>
+
+              <div class="center">B</div>
+              <div class="left">Good</div>
+              <div class="center">3.00</div>
+              <div class="center">80 to 89</div>
+
+              <div class="center">C</div>
+              <div class="left">Fair</div>
+              <div class="center">2.00</div>
+              <div class="center">70 to 79</div>
+
+              <div class="center">F</div>
+              <div class="left">Fail</div>
+              <div class="center">0.00</div>
+              <div class="center">0 to 69</div>
+
+              <div class="center">W</div>
+              <div class="left">Student-Initiated Withdrawal</div>
+              <div class="center">Not Applicable</div>
+              <div class="center">-</div>
+
+              <div class="center">AW</div>
+              <div class="left">Administrative Withdrawal</div>
+              <div class="center">Not Applicable</div>
+              <div class="center">-</div>
+
+              <div class="center">I</div>
+              <div class="left">Incomplete</div>
+              <div class="center">Not Applicable</div>
+              <div class="center">-</div>
+
+              <div class="center">T</div>
+              <div class="left">Transfer Credit Accepted</div>
+              <div class="center">Not Applicable</div>
+              <div class="center">-</div>
+            </div>
+
+            <div class="emphasize vspacer">Grading Criteria</div>
+
+            <div class="vspacer">
+              <i>A = Excellent</i>
+            </div>
+
+            <div class="vspacer">
+              The student demonstrates an advanced knowledge of all the content
+              and skills presented in the course and uses professional or
+              personal experience to contribute to class knowledge in a unique
+              and insightful manner. The student has excellent writing skills
+              and participates actively in all aspects of the learning process.
+            </div>
+
+            <div class="vspacer">
+              <i>B = Good</i>
+            </div>
+
+            <div class="vspacer">
+              The student demonstrates knowledge of most of the content and
+              skills presented in the course and often uses relevant
+              professional or personal experience to contribute to class
+              knowledge. The student has very good writing skills and
+              participates frequently in the online classroom.
+            </div>
+
+            <div class="vspacer">
+              <i>C = Fair</i>
+            </div>
+
+            <div class="vspacer">
+              The student demonstrates enough knowledge of the content and
+              skills presented in the course and applies relevant professional
+              or personal experience to class topics. The quality and quantity
+              of work presented by the student on course assignments in
+              participation forums are acceptable.
+            </div>
+
+            <div class="vspacer">
+              <i>F = Fail</i>
+            </div>
+
+            <div class="vspacer">
+              The quality and quantity of work presented by the student are
+              unacceptable.
+            </div>
+
+            <div class="vspacer">
+              <i>W = Withdrawal</i>
+            </div>
+
+            <div class="vspacer">
+              Students receive a grade of &ldquo;W&rdquo; if they officially
+              withdraw from the course prior to completing the course,
+              regardless of whether they were determined to be passing or
+              failing the course by the faculty member, at the time of
+              withdrawal. The grade is not calculated in the GPA and the course
+              credits are not assigned for course work ending in a withdrawal.
+              Course withdrawals are included in the student academic record and
+              transcripts.
+            </div>
+
+            <div class="vspacer">
+              <i>AW = Administrative Withdrawal</i>
+            </div>
+
+            <div class="vspacer">
+              Administrative Withdrawal refers to a student course withdrawal
+              which is initiated by the school for reasons such as: failure to
+              participate, not meeting a course prerequisite, academic conduct
+              issues, etc. Administrative Withdrawal, which occurs after a
+              course has already started, leads to a grade of AW entered on the
+              student&rsquo;s academic record. The AW grade has no effect on the
+              student&rsquo;s academic GPA.
+            </div>
+
+            <div class="vspacer">
+              <i>I = Incomplete</i>
+            </div>
+
+            <div class="vspacer">
+              Students may request an Incomplete status (grade of I) by
+              submitting an Incomplete form on RIMS > Dashboard > Classes >
+              Request Incomplete Grade, or copy and paste the link
+              <a href="/rims/classes/incomplete"
+                >www.richmindale.com/rims/classes/incomplete</a
+              >
+              in a web browser. Select the appropriate course in the list and
+              click the Request Incomplete Grade button. A notification email is
+              sent to the student and instructor confirming receipt of the
+              request. The instructor must approve the request through the
+              system. Approval of Incomplete status is at the discretion of the
+              instructor. Students have 4 weeks to complete all course work
+              after being assigned a grade of I. Failure to complete all course
+              work results in the students earning the grade based on the
+              coursework completed. A grade of “I” is not entered into the GPA
+              calculation or the student academic record, but the grade earned
+              after the completion of the extension period is entered into both
+              GPA calculation and the student academic record.
+            </div>
+
+            <div class="vspacer">
+              <i>T = Transfer Credit Accepted</i>
+            </div>
+
+            <div class="vspacer">
+              Students&rsquo; completed courses from other institutions that are
+              transferred to Richmindale College are indicated with the grade of
+              &ldquo;T&rdquo;. The grade is not calculated in the GPA.
+            </div>
+
+            <div class="vspacer">
+              <i>R = Repeated Course</i>
+            </div>
+
+            <div class="vspacer">
+              Repeated courses are recorded with the grade of &ldquo;R&rdquo;.
+              Only the highest grade of a repeated course appears in the student
+              academic record and transcripts with an asterisk symbol
+              &ldquo;*&rdquo; added after the grade that indicates the grade
+              earned is in a repeated course, and is used in calculating the
+              GPA.
+            </div>
+
+            <div class="emphasize vspacer">Grade Challenges</div>
+
+            <div class="vspacer">
+              A student may challenge a final course grade if there is clear and
+              credible evidence of arbitrary or unprofessional grading.
+              Individual assignment grades must be handled between the student
+              and the faculty member for the course.
+            </div>
+
+            <div class="vspacer">
+              The following policies and procedures apply to all grade
+              challenges:
+            </div>
+
+            <div class="grid-2 lspacer vspacer">
+              <div>1.</div>
+              <div>
+                If a student believes that the final course grade is the result
+                of an arbitrary or unprofessional grading by the course
+                instructor, the student may dispute the grade by sending an
+                email to the instructor within 7 calendar days of the final
+                grade being posted. A copy of the communication should be
+                preserved.
+              </div>
+
+              <div class="vspacer">2.</div>
+              <div class="vspacer">
+                If a satisfactory solution cannot be found, the student may
+                challenge the grade within 21 calendar days of the final grade
+                posting date by submitting a challenge form on RIMS > Dashboard
+                > Academics > Performance > Challenge Grade, or copy and paste
+                the link
+                <a href="/rims/grading/challenge"
+                  >www.richmindale.com/rims/grading/challenge</a
+                >
+                in a web browser. Click the New button to create a new
+                challenge. Upon submission of the challenge form online, a
+                notification email is sent to the student for the receipt of the
+                form. The challenge may be sent via email to
+                <a href="mailto:grievance@richmindale.com"
+                  >grievance@richmindale.com</a
+                >.
+              </div>
+
+              <div class="vspacer">3.</div>
+              <div class="vspacer">
+                The Chief Academic Officer or a designee makes the final
+                determination after reviewing all related documentation and
+                consulting with both the student and the faculty member.
+              </div>
+
+              <div class="vspacer">4.</div>
+              <div class="vspacer">
+                The student is notified via email of the decision of the Chief
+                Academic Officer or a designee within 10 business days from the
+                challenge submission date.
+              </div>
+
+              <div class="vspacer">5.</div>
+              <div class="vspacer">
+                The student may appeal against the grade challenge decision
+                within 7 calendar days of receiving the decision through
+                Richmindale&rsquo;s website online on RIMS > Dashboard >
+                Academics > Performance > Challenge Grade, or copy and paste the
+                link
+                <a href="/rims/grading/challenge"
+                  >www.richmindale.com/rims/grading/challenge</a
+                >
+                in a web browser. Select the challenge in the list and click the
+                Appeal button. The appeal may be sent via email to
+                <a href="mailto:grievance@richmindale.com"
+                  >grievance@richmindale.com</a
+                >.
+              </div>
+            </div>
+
+            <div class="page-title item-descr vspacer">4. References</div>
+            <div class="grid-2 vspacer">
+              <div>None</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- End of Static Page -->
+    </div>
+
+    <div class="footer">
+      <div class="page-container">
+        <div class="footer-container">
+          <div class="grid-2 gap-30x30">
+            <div class="footer-section">
+              <div class="footer-title">
+                <a href="index.htm">RICHMINDALE COLLEGE LLC</a>
+              </div>
+              <div class="footer-line"><a href="contact">Contact Us</a></div>
+              <div class="footer-line">
+                <div class="grid-bullet-2">
+                  <div style="margin-left: 2px">
+                    <span class="fas fa-map-marker-alt"></span>
+                  </div>
+                  <div>
+                    &nbsp; 185 N. Apache Trail, Suite 1, Apache Junction<br />
+                    &nbsp; Arizona 85120, United States of America
+                  </div>
+                </div>
+              </div>
+              <div class="footer-line">
+                <a href="mailto:info@richmindale.com">
+                  <span class="grid-bullet-2">
+                    <div><span class="fa fa-envelope"></span></div>
+                    <div class="left">&nbsp; info@richmindale.com</div>
+                  </span>
+                </a>
+              </div>
+              <div class="footer-line">
+                <div class="grid-bullet-2">
+                  <div><span class="fas fa-phone"></span></div>
+                  <div>&nbsp; Phone: +1 (928) 499-3936 / +1 (602) 881-4176</div>
+                </div>
+              </div>
+              <div class="footer-line">&nbsp;</div>
+              <div class="footer-line">Richmindale&reg;</div>
+              <div class="footer-line">Home of the rich minds.</div>
+              <div class="footer-line">
+                Richmindale College LLC. All rights reserved.
+              </div>
+            </div>
+
+            <div class="soc-med">
+              <a
+                href="https://www.facebook.com/richmindale.us"
+                title="www.facebook.com/richmindale.us"
+                ><span class="fab fa-facebook"></span
+              ></a>
+            </div>
+          </div>
+
+          <div class="grid-2 gap-30x30">
+            <div class="footer-section">
+              <div class="footer-title">QUICK ACCESS LINKS</div>
+              <div class="footer-line">
+                <a href="academics/programs/index.htm">View Degree Programs</a>
+              </div>
+              <div class="footer-line">
+                <a href="academics/courses/index.htm">View Courses</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions/catalog.htm">View Catalog</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions">Apply for Admission</a>
+              </div>
+              <div class="footer-line">
+                <a href="enrollment">Enroll in Courses</a>
+              </div>
+              <div class="footer-line">
+                <a href="https://moodle.richmindale.com"
+                  >Participate in Classes</a
+                >
+              </div>
+              <div class="footer-line">
+                <a href="policies/registrar/cancellation.htm"
+                  >Cancellation &amp; Refund</a
+                >
+              </div>
+              <!-- still to confirm -->
+              <!-- <div class="footer-line"><a href="policies/admissions/index.htm">Admissions Policies</a></div>
+						<div class="footer-line"><a href="policies/academics/index.htm">Academic Policies</a></div> -->
+            </div>
+            <div class="footer-section">
+              <div class="footer-title">COMMON SERVICES</div>
+              <div class="footer-line">
+                <a href="students/orientation.htm"
+                  >View Orientation Materials</a
+                >
+              </div>
+              <div class="footer-line">
+                <a href="services/graduation">Apply for Graduation</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Request for Transcript</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/documents">Request for Documents</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/services/bankpayment">Request for Bank Details</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Transfer Credits</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/contact/complaints">Raise Complaints/Grievance</a>
+              </div>
+            </div>
+
+            <div class="footer-section">
+              <div class="footer-title">EXPLORE RICHMINDALE</div>
+              <div class="footer-line"><a href="index.htm">Home</a></div>
+              <div class="footer-line">
+                <a href="admissions/index.htm">Admissions</a>
+              </div>
+              <div class="footer-line"><a href="enrollment">Enrollment</a></div>
+              <div class="footer-line">
+                <a href="academics/index.htm">Academics</a>
+              </div>
+              <div class="footer-line">
+                <a href="admissions/catalog.htm">Catalog</a>
+              </div>
+              <div class="footer-line">
+                <a href="media/index.htm">Media &amp; Events</a>
+              </div>
+              <div class="footer-line"><a href="about.htm">About Us</a></div>
+              <div class="footer-line"><a href="contact">Contact Us</a></div>
+              <div class="footer-line"><a href="faq.htm">FAQ</a></div>
+            </div>
+
+            <div class="footer-section">
+              <div class="footer-title">JOIN RICHMINDALE</div>
+              <div class="footer-line">
+                <a href="announcement.htm">Announcements</a>
+              </div>
+              <div class="footer-line">
+                <a href="rims/login">Student Login</a>
+              </div>
+              <div class="footer-line">
+                <a href="nauLibrary.htm">Library</a>
+              </div>
+              <div class="footer-line"><a href="payment">Payments</a></div>
+              <div class="footer-line">
+                <a href="services/index.htm">Services</a>
+              </div>
+              <div class="footer-line">
+                <a href="research/index.htm">Research</a>
+              </div>
+              <div class="footer-line">
+                <a href="policies/index.htm">Policies</a>
+              </div>
+              <div class="footer-line">
+                <a href="alumni/index.htm">Alumni Events</a>
+              </div>
+              <div class="footer-line">
+                <a href="jobsearch.htm">Job Search</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fixed footer -->
+      <div class="footer-container-fixed">
+        <div class="page-container">
+          <div class="footer-wrapper">
+            <div class="footer-nav nowrap">
+              <a href="terms.htm" class="nowrap">Terms of Use</a>
+              <span class="sep">|</span>
+              <a href="privacy.htm" class="nowrap">Privacy Policy</a>
+            </div>
+            <div class="footer-copyright">
+              Copyright 2025 Richmindale College LLC
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
