@@ -1,0 +1,311 @@
+<?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
+$db_host = '74.208.74.11';
+$db_name = 'db_a7c3bd_bizwov4';
+$db_user = 'moodleguy';
+$db_pass = 'T9WFrElkyc';
+
+// Initialize variables
+$message = '';
+$messageType = '';
+$isValid = false;
+$resultData = null;
+
+// Process form submission
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['verify_code'])) {
+    $code = isset($_POST['code']) ? trim($_POST['code']) : '';
+
+    if (empty($code)) {
+        $message = 'Verification code is required.';
+        $messageType = 'error';
+    } elseif (strlen($code) < 3) {
+        $message = 'Code must be at least 3 characters';
+        $messageType = 'error';
+    } else {
+        try {
+            $conn = new PDO("mysql:host=$db_host;dbname=$db_name", $db_user, $db_pass);
+            $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+$stmt = $conn->prepare("SELECT hashcode, document, studentid, firstname,
+middlename, lastname, DateCreated, Program FROM vcode WHERE hashcode = :code");
+$stmt->bindParam(':code', $code); $stmt->execute(); $resultData =
+$stmt->fetch(PDO::FETCH_ASSOC); if ($resultData) { $isValid = true; $message =
+'The document you have is valid'; $messageType = 'success'; } else { $isValid =
+false; $message = 'The document does not exist in our system.'; $messageType =
+'error'; } } catch (PDOException $e) { $message = 'Verification Service is
+temporarily unavailable.'; $messageType = 'error'; } } } ?>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document Verification - Richmindale College</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+        font-size: 0.9rem;
+        background-color: #f9f9f9;
+        overflow-x: hidden;
+      }
+      .header-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #37373d;
+        padding: 16px 0 9px 0;
+        z-index: 100;
+      }
+      .page-container {
+        width: 80%;
+        margin: 0 auto;
+      }
+      .main-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+      }
+      .org {
+        display: flex;
+        align-items: center;
+      }
+      .logo {
+        width: 50px;
+      }
+      .org-name {
+        color: #f6c802;
+        font-size: 1.3rem;
+        margin-left: 10px;
+        letter-spacing: 1px;
+      }
+
+      /* Navigation */
+      .nav-container {
+        position: fixed;
+        top: 75px;
+        width: 100%;
+        padding: 4px 0 3px 0;
+        background: linear-gradient(90deg, #f6c802, #ff7d01);
+        border-bottom: 4px solid #02050a;
+        z-index: 98;
+      }
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .nav li a {
+        color: #4f0802;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+
+      /* Content Area */
+      .services-wrapper {
+        padding-top: 130px;
+        min-height: 100vh;
+      }
+      .page-banners {
+        background: #07070a;
+        height: 150px;
+        display: flex;
+        align-items: center;
+        padding-left: 10%;
+        color: white;
+      }
+      .verification-card {
+        margin-top: -30px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        border: none;
+      }
+
+      .result-detail-box {
+        background: #f8f9fa;
+        border-left: 4px solid #f6c802;
+        padding: 20px;
+        border-radius: 4px;
+        margin-top: 20px;
+      }
+      .result-label {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        color: #6c757d;
+        font-weight: 600;
+        margin-bottom: 2px;
+      }
+      .result-value {
+        font-size: 1rem;
+        color: #37373d;
+        margin-bottom: 12px;
+      }
+
+      .footer {
+        background-color: #37373d;
+        color: #e0e0e0;
+        padding: 40px 0 100px;
+        margin-top: 50px;
+        font-size: 0.8rem;
+      }
+      .footer a {
+        color: #d8d8d8;
+        text-decoration: none;
+      }
+      .footer-title {
+        color: #f2b007;
+        margin-bottom: 15px;
+        font-weight: 600;
+      }
+      .btn-primary {
+        background-color: #37373d !important;
+        border: none !important;
+        color: #ff7101 !important;
+        padding: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-container">
+      <div class="page-container">
+        <div class="main-header">
+          <div class="org">
+            <a href="/"
+              ><img src="/img/richmindale100px.webp" alt="Logo" class="logo"
+            /></a>
+            <div class="org-name">Richmindale College</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-container">
+      <div class="page-container">
+        <ul class="nav">
+          <li><a href="/">Home</a></li>
+          <li><a href="/admissions/">Admissions</a></li>
+          <li><a href="/academics/">Academics</a></li>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="services-wrapper">
+      <div class="page-banners">
+        <h1 class="page-title">Document Verification</h1>
+      </div>
+
+      <div class="container pb-5">
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <div class="card verification-card">
+              <div class="card-body p-4 p-md-5">
+                <form method="POST" action="./">
+                  <div class="mb-4">
+                    <label for="code" class="form-label fw-bold"
+                      >Enter Verification Code</label
+                    >
+                    <input
+                      type="text"
+                      id="code"
+                      name="code"
+                      class="form-control form-control-lg"
+                      placeholder="e.g. RM-XXXX-XXXX"
+                      value="<?php echo isset($_POST['code']) ? htmlspecialchars($_POST['code']) : ''; ?>"
+                      required
+                    />
+                  </div>
+
+                  <?php if ($messageType === 'success'): ?>
+                  <div class="alert alert-success">
+                    <i class="bi bi-check-circle-fill me-2"></i>
+                    <?php echo $message; ?>
+                  </div>
+
+                  <div class="result-detail-box">
+                    <div class="result-label">Student Name</div>
+                    <div class="result-value">
+                      <?php echo htmlspecialchars($resultData['firstname'] . ' ' . $resultData['middlename'] . ' ' . $resultData['lastname']); ?>
+                    </div>
+
+                    <div class="result-label">Document Type</div>
+                    <div class="result-value">
+                      <?php echo htmlspecialchars($resultData['document']); ?>
+                    </div>
+
+                    <div class="result-label">Program</div>
+                    <div class="result-value">
+                      <?php echo htmlspecialchars($resultData['Program']); ?>
+                    </div>
+
+                    <div class="result-label">Date Issued</div>
+                    <div class="result-value">
+                      <?php echo htmlspecialchars($resultData['DateCreated']); ?>
+                    </div>
+                  </div>
+                  <?php endif; ?>
+
+                  <?php if ($messageType === 'error'): ?>
+                  <div class="alert alert-danger">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                    <?php echo $message; ?>
+                  </div>
+                  <?php endif; ?>
+
+                  <div class="d-grid mt-4">
+                    <button
+                      type="submit"
+                      name="verify_code"
+                      class="btn btn-primary btn-lg"
+                    >
+                      Verify Now
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="page-container text-center">
+        <div class="footer-title">RICHMINDALE COLLEGE LLC</div>
+        <p>185 N. Apache Trail, Suite 1, Apache Junction, Arizona 85120</p>
+        <p>© 2025 Richmindale College. All rights reserved.</p>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
